@@ -4,159 +4,210 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elena Korchmina — Economic Historian</title>
-<meta name="description" content="Elena Korchmina, economic historian, Department of Economics, University of Bologna. Research on the economic history of pre-industrial Russia, fiscal regimes and the nobility.">
+<meta name="description" content="Elena Korchmina, economic historian, Department of Economics, University of Bologna. Research on the economic history of pre-industrial Russia: growth, taxation, inequality, serfdom, nobility and women's wealth.">
+<meta name="author" content="Elena Korchmina">
+<meta property="og:title" content="Elena Korchmina — Economic Historian">
+<meta property="og:description" content="Elena Korchmina, economic historian, Department of Economics, University of Bologna. Research on the economic history of pre-industrial Russia: growth, taxation, inequality, serfdom, nobility and women's wealth.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elena.korchmina.net/">
+<meta property="og:image" content="https://elena.korchmina.net/Korchmina%27s%20picture.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#1f1b16; --muted:#6b6257; --paper:#faf7f2; --rule:#e2dacd; --accent:#8a2f2a;
+    --paper:#F8F5F0; --ink:#24211D; --muted:#5D554D; --accent:#8C2926; --rule:#DDD4C8;
+    --nav:#3F3A34; --soft:#F1EBE2;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--paper);color:var(--ink);
-       font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.65}
-  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(138,47,42,.25)}
+       font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.6}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,41,38,.45)}
   a:hover{border-bottom-color:var(--accent)}
-  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
-  nav{position:sticky;top:0;background:rgba(250,247,242,.94);backdrop-filter:blur(6px);
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  .sans{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+
+  nav{position:sticky;top:0;background:rgba(248,245,240,.95);backdrop-filter:blur(6px);
       border-bottom:1px solid var(--rule);z-index:10}
-  nav .wrap{display:flex;justify-content:center;align-items:center;height:56px}
-  nav .brand{font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600;border:0;color:var(--ink)}
-  nav ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;font-size:15px}
-  nav ul a{color:var(--muted);border:0}
+  nav ul{list-style:none;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;justify-content:center;
+         gap:4px 26px;min-height:58px;align-items:center;max-width:980px;
+         font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:16px}
+  nav ul a{color:var(--nav);border:0;padding:4px 0}
   nav ul a:hover{color:var(--accent)}
-  header{padding:88px 0 56px;border-bottom:1px solid var(--rule)}
-  h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(44px,7vw,68px);
-     line-height:1.05;margin:0 0 14px;letter-spacing:-.01em}
-  .role{font-size:19px;color:var(--muted);margin:0}
-  .role strong{color:var(--ink);font-weight:600}
-  .links{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:16px}
-  section{padding:56px 0;border-bottom:1px solid var(--rule)}
-  h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:32px;margin:0 0 22px}
-  h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
-     font-weight:600;margin:34px 0 12px}
+  nav ul a.on{color:var(--accent);border-bottom:2px solid var(--accent)}
+
+  /* two-column layout: photo column + content column, shared by every section on the home page */
+  .grid{display:grid;grid-template-columns:190px 1fr;gap:0 48px}
+  .grid > .col{grid-column:2}
+  header{padding:64px 0 48px}
+  .photo{width:190px;height:190px;border-radius:50%;object-fit:cover;object-position:50% 30%;
+         border:4px solid #fff;background:#e9e2d6;box-shadow:0 18px 40px -18px rgba(36,33,29,.45)}
+  h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(40px,5.5vw,60px);
+     line-height:1.05;margin:4px 0 10px;letter-spacing:-.01em}
+  .role{margin:0;font-size:19px;font-weight:600}
+  .affil{margin:2px 0 0;font-size:18px;color:var(--muted)}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 26px}
+  .btn{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:15px;
+       border:1px solid var(--accent);border-radius:6px;padding:8px 16px;color:var(--accent);background:#fff}
+  .btn:hover{background:var(--accent);color:#fff}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.primary:hover{background:#6f1f1d}
+  .bio p{margin:0 0 14px}
+  .label{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:12px;
+         letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:26px 0 10px}
+  .social{display:flex;flex-wrap:wrap;gap:8px}
+  .social a{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;
+            border:1px solid var(--rule);border-radius:999px;padding:5px 13px;background:#fff;color:var(--nav)}
+  .social a:hover{border-color:var(--accent);color:var(--accent)}
+
+  section{padding:48px 0;border-top:1px solid var(--rule)}
+  main.page-top section{border-top:0;padding-top:56px}
+  h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:34px;margin:0 0 22px}
+  h3{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:13px;letter-spacing:.14em;
+     text-transform:uppercase;color:var(--muted);font-weight:600;margin:38px 0 12px}
+  h3:first-child{margin-top:0}
   p{margin:0 0 16px}
+  .narrow{max-width:760px}
+
+  .news{list-style:none;margin:0;padding:0}
+  .news li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+  .news li:first-child{border-top:0}
+  .news .when{color:var(--muted);font-weight:600}
+
   .timeline{list-style:none;margin:0;padding:0}
-  .timeline li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:8px 0}
+  .timeline li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:8px 0}
   .timeline .when{color:var(--muted);font-size:16px}
-  .topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:8px}
+
+  .topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:6px}
   .topic{border-left:2px solid var(--accent);padding:4px 0 4px 16px}
   .topic b{display:block;font-weight:600}
   .topic span{color:var(--muted);font-size:16px}
+
   ol.pubs{list-style:none;margin:0;padding:0}
   ol.pubs li{padding:14px 0;border-top:1px solid var(--rule)}
   ol.pubs li:first-child{border-top:0}
-  .yr{display:inline-block;min-width:52px;color:var(--accent);font-weight:600}
+  .yr{display:inline-block;min-width:52px;color:var(--muted);font-weight:600}
   .title{font-weight:600}
+  a.title{color:var(--ink);border-bottom:1px solid rgba(140,41,38,.45)}
+  a.title:hover{color:var(--accent)}
   .venue{font-style:italic}
   .note{display:block;font-size:15px;color:var(--muted);margin-top:4px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .tag{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:12.5px;
+       border-radius:4px;padding:3px 9px;border:1px solid var(--rule);background:#fff;color:var(--nav)}
+  a.tag:hover{border-color:var(--accent);color:var(--accent)}
+  .tag.oa{background:#EEF3EA;border-color:#C9D8BF;color:#2F5A2A}
+  a.tag.oa:hover{border-color:#2F5A2A;color:#2F5A2A}
+
+  .license{margin:0 0 30px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--soft);
+           font-size:16px;line-height:1.55;color:var(--muted)}
+  .license b{color:var(--ink)}
+  .key{font-size:15px;color:var(--muted);margin:-8px 0 26px}
+
+  .channel{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px 24px;
+           border:1px solid var(--rule);border-radius:10px;background:#fff}
+  .channel b{font-size:22px;font-family:"Cormorant Garamond",Georgia,serif}
+  .channel p{margin:4px 0 0;color:var(--muted);font-size:16px}
+  .videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+  .video{border:0;color:var(--ink);display:block}
+  .video img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block;background:#e9e2d6}
+  .video .vt{display:block;font-weight:600;margin-top:8px;line-height:1.35}
+  .video .vm{display:block;font-size:14.5px;color:var(--muted);margin-top:2px}
+  .video:hover .vt{color:var(--accent)}
+
   .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-  .contact-grid div span{display:block;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  footer{padding:32px 0 48px;color:var(--muted);font-size:14px}
-  @media (max-width:600px){
-    nav .brand{display:none}
-    nav .wrap{justify-content:center}
-    nav ul{gap:14px;font-size:14px;overflow-x:auto;white-space:nowrap}
+  .contact-grid div span{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+                         font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+
+  footer{padding:30px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
+
+  @media (max-width:760px){
+    nav ul{gap:2px 16px;font-size:15px;padding:8px 12px}
+    .grid{grid-template-columns:1fr}
+    .grid > .col{grid-column:1}
+    header{padding:32px 0 28px}
+    .photo-col{display:flex;justify-content:center;margin-bottom:18px}
+    .photo{width:150px;height:150px}
+    .head-text{text-align:center}
+    .actions{justify-content:center}
     .timeline li{grid-template-columns:1fr;gap:0}
-    header{padding:56px 0 40px}
-  }
-  .hero{display:grid;grid-template-columns:190px 1fr;gap:48px;align-items:center}
-  .wide{max-width:980px}
-  .photo{width:190px;height:190px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:4px solid #fff;background:#e9e2d6;
-         box-shadow:0 18px 40px -18px rgba(31,27,22,.45)}
-  .hero h1{font-size:clamp(40px,5.5vw,60px)}
-  .hero .intro{margin-top:18px;font-size:18px}
-  .news{list-style:none;margin:0;padding:0}
-  .news li{display:grid;grid-template-columns:70px 1fr;gap:14px;padding:9px 0;border-top:1px solid var(--rule)}
-  .news li:first-child{border-top:0}
-  .news .when{color:var(--accent);font-weight:600}
-  @media (max-width:760px){
-    .hero{grid-template-columns:1fr;gap:28px;text-align:left}
-    .photo{width:160px;height:160px}
-  }
-  .license{margin-top:22px;padding:12px 16px;border-left:3px solid var(--accent);background:#f3ede3;
-           font-size:15px;line-height:1.55;color:var(--muted)}
-  nav ul a.on{color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:3px}
-  .page-top{padding-top:28px}
-  .hero{align-items:start}
-  .about-h{font-size:26px;margin:26px 0 12px}
-  .hero .links{margin-top:20px}
-  .email{margin:10px 0 0;font-size:17px}
-  .hero p.role{margin-bottom:0}
-  .hero .email + p{margin-top:22px}
-  .social{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-  .social a{border:1px solid var(--rule);border-radius:999px;padding:5px 14px;font-size:15px;background:#fff}
-  .social a:hover{border-color:var(--accent)}
-  @media (max-width:760px){
-    .hero{justify-items:center;text-align:center}
-    .hero > div{text-align:left}
-    .hero h1,.hero .role,.hero .email{text-align:center}
-    .social{justify-content:center}
-    header{padding:36px 0 32px}
+    .news li{grid-template-columns:52px 1fr}
+    .channel{grid-template-columns:1fr}
+    section{padding:36px 0}
   }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Elena Korchmina",
+ "jobTitle":"Senior Assistant Professor of Economic History",
+ "affiliation":{"@type":"CollegeOrUniversity","name":"University of Bologna"},
+ "email":"mailto:elena.korchmina@unibo.it","url":"https://elena.korchmina.net/",
+ "image":"https://elena.korchmina.net/Korchmina%27s%20picture.jpg",
+ "sameAs":["https://orcid.org/0000-0003-0985-9527","https://ideas.repec.org/f/pko661.html",
+           "https://southerndenmark.academia.edu/ElenaKorchmina","https://t.me/economhistory",
+           "https://www.unibo.it/sitoweb/elena.korchmina"]}
+</script>
 </head>
 <body>
-
 <nav>
-  <div class="wrap wide">
-    <ul>
-      <li><a href="index.html" class="on">Home</a></li>
-      <li><a href="research.html">Research</a></li>
-      <li><a href="publications.html">Publications</a></li>
-      <li><a href="teaching.html">Teaching</a></li>
-      <li><a href="cv.html">CV</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
+  <ul>
+    <li><a href="index.html" class="on">Home</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="publications.html">Publications</a></li>
+    <li><a href="teaching.html">Teaching</a></li>
+    <li><a href="media.html">Media</a></li>
+    <li><a href="cv.html">CV</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
 </nav>
 
 <header>
-  <div class="wrap wide">
-    <div class="hero">
-      <img class="photo" src="Korchmina%27s%20picture.jpg" alt="Elena Korchmina"
-           onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 260 320%22><rect width=%22260%22 height=%22320%22 fill=%22%23e9e2d6%22/><circle cx=%22130%22 cy=%22125%22 r=%2252%22 fill=%22%23cfc4b3%22/><path d=%22M40 320c0-60 40-105 90-105s90 45 90 105z%22 fill=%22%23cfc4b3%22/></svg>'">
-      <div>
+  <div class="wrap grid">
+    <div class="photo-col"><img class="photo" src="Korchmina%27s%20picture.jpg" alt="Elena Korchmina"></div>
+    <div class="col">
+      <div class="head-text">
         <h1>Elena Korchmina</h1>
-        <p class="role"><strong>Economic historian.</strong> Senior Assistant Professor, Department of Economics, University of Bologna</p>
-        <p class="email"><a href="mailto:elena.korchmina@unibo.it">elena.korchmina@unibo.it</a></p>
+        <p class="role">Economic historian</p>
+        <p class="affil">Senior Assistant Professor, Department of Economics, University of Bologna</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:elena.korchmina@unibo.it">Email</a>
+          <a class="btn" href="publications.html">Publications</a>
+          <a class="btn" href="Korchmina%20CV%202026%20June%20updated.pdf">Download CV (PDF)</a>
+        </div>
+      </div>
+      <div class="bio">
         <p>I am an economic historian working on the economic history of pre-industrial Russia. My research focuses on fiscal regimes, inequality and living standards, and on the history of the nobility and of women's wealth, and on how they shaped economic growth in the Russian Empire.</p>
         <p>I hold a PhD in Russian History and moved into economic history after it, so much of my work tries to bring historians and economists into conversation. I am currently writing a book, <em>How Russian Women Chose Patriarchy: Peer-Pressure, Rising Prosperity, and the Enlightenment Ideal</em>, under contract with Princeton University Press.</p>
-        <div class="social">
-          <a href="https://orcid.org/0000-0003-0985-9527">ORCID</a>
-          <a href="https://ideas.repec.org/f/pko661.html">RePEc</a>
-          <a href="https://southerndenmark.academia.edu/ElenaKorchmina">Academia.edu</a>
-          <a href="https://t.me/economhistory">Telegram</a>
-          <a href="https://www.unibo.it/sitoweb/elena.korchmina">University of Bologna</a>
-        </div>
-        <p class="license">You are welcome to use my papers for non-commercial purposes (research, teaching, study), with proper citation. Commercial use requires my written permission. For articles already published in journals, the publisher’s terms also apply.</p>
-        
-        
-        
+      </div>
+      <p class="label">Profiles</p>
+      <div class="social">
+        <a href="https://orcid.org/0000-0003-0985-9527">ORCID</a>
+        <a href="https://ideas.repec.org/f/pko661.html">RePEc</a>
+        <a href="https://southerndenmark.academia.edu/ElenaKorchmina">Academia.edu</a>
+        <a href="https://t.me/economhistory">Telegram</a>
+        <a href="https://www.unibo.it/sitoweb/elena.korchmina">University of Bologna</a>
       </div>
     </div>
   </div>
 </header>
 
 <main>
-
-
 <section id="news">
-  <div class="wrap">
-    <h3 style="margin-top:0">Recent publications</h3>
-    <ul class="news">
-      <li><span class="when">2026</span><span>“How Extractive Was Russian Serfdom? Income Inequality in Moscow Province in the Early Nineteenth Century” (with M. Malinowski), <em>The Journal of Economic History</em> 86(1).</span></li>
-      <li><span class="when">2024</span><span>“Catching-Up and Falling Behind: Russian Economic Growth, 1690s–1880s” (with S. Broadberry), <em>The Journal of Economic History</em> 84(4). <a href="https://doi.org/10.1017/S0022050724000287">Open access</a></span></li>
-      <li><span class="when">2024</span><span>“Should I Stay or Should I Go? Living Standards of Serfs and Peasants in 18th-Century Moscow,” <em>Rivista di Storia Economica</em>.</span></li>
-    </ul>
+  <div class="wrap grid">
+    <div class="col">
+      <h3>Recent publications</h3>
+      <ul class="news">
+        <li><span class="when">2026</span><span><a class="title" href="https://doi.org/10.1017/S0022050725101071">“How Extractive Was Russian Serfdom? Income Inequality in Moscow Province in the Early Nineteenth Century”</a> (with M. Malinowski), <em>The Journal of Economic History</em> 86(1). Open access.</span></li>
+        <li><span class="when">2024</span><span><a class="title" href="https://doi.org/10.1017/S0022050724000287">“Catching-Up and Falling Behind: Russian Economic Growth, 1690s–1880s”</a> (with S. Broadberry), <em>The Journal of Economic History</em> 84(4). Open access.</span></li>
+        <li><span class="when">2024</span><span><a class="title" href="https://doi.org/10.1410/115800">“Should I Stay or Should I Go? Living Standards of Serfs and Peasants in 18th-Century Moscow”</a>, <em>Rivista di Storia Economica</em>.</span></li>
+      </ul>
 
-    <h3>Invited talks</h3>
-    <ul class="news">
-      <li><span class="when">2026</span><span>Institute of Economics, Sant’Anna School of Advanced Studies, Pisa: “How Russian Women Chose Patriarchy: Peer-Pressure, Rising Prosperity, and the Enlightenment Ideal.”</span></li>
-      <li><span class="when">2024</span><span>University of Oxford: “Wealth, Inequality and Sex: The Changes in Female and Male Wealth and Their Consequences for the Governance of the Russian Empire.”</span></li>
-      <li><span class="when">2024</span><span>University of Padova: “Russian Serfdom and Its Peculiarities.”</span></li>
-    </ul>
+      <h3>Invited talks</h3>
+      <ul class="news">
+        <li><span class="when">2026</span><span>Institute of Economics, Sant’Anna School of Advanced Studies, Pisa: “How Russian Women Chose Patriarchy: Peer-Pressure, Rising Prosperity, and the Enlightenment Ideal.”</span></li>
+        <li><span class="when">2026</span><span>Paris School of Economics: “How Russian Women Chose Patriarchy: Peer-Pressure, Rising Prosperity, and the Enlightenment Ideal.”</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 </main>
@@ -164,6 +215,5 @@
 <footer>
   <div class="wrap">© Elena Korchmina · <a href="mailto:elena.korchmina@unibo.it">elena.korchmina@unibo.it</a></div>
 </footer>
-
 </body>
 </html>

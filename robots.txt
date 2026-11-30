@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /old1.html
+Disallow: /old(2).html
+Sitemap: https://elena.korchmina.net/sitemap.xml

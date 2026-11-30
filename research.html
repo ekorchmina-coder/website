@@ -54,8 +54,8 @@
   .btn.primary{background:var(--accent);color:#fff}
   .btn.primary:hover{background:#6f1f1d}
   .bio p{margin:0 0 14px}
-  .label{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:12px;
-         letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:26px 0 10px}
+  .label{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;
+         letter-spacing:0;color:var(--muted);font-weight:600;margin:26px 0 10px}
   .social{display:flex;flex-wrap:wrap;gap:8px}
   .social a{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;
             border:1px solid var(--rule);border-radius:999px;padding:5px 13px;background:#fff;color:var(--nav)}
@@ -64,8 +64,8 @@
   section{padding:48px 0;border-top:1px solid var(--rule)}
   main.page-top section{border-top:0;padding-top:56px}
   h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:34px;margin:0 0 22px}
-  h3{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:13px;letter-spacing:.14em;
-     text-transform:uppercase;color:var(--muted);font-weight:600;margin:38px 0 12px}
+  h3{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:15px;letter-spacing:0;
+     color:var(--muted);font-weight:600;margin:38px 0 12px}
   h3:first-child{margin-top:0}
   p{margin:0 0 16px}
   .narrow{max-width:760px}
@@ -120,6 +120,26 @@
   .contact-grid div span{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
                          font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 
+
+  .lead{font-size:21px;line-height:1.55;margin:0 0 40px;color:var(--ink)}
+  .book{padding:30px 0 34px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:46px}
+  .book .kicker{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;color:var(--muted);font-weight:600;margin:0 0 10px}
+  .book h2.booktitle{font-size:clamp(30px,4vw,40px);line-height:1.12;margin:0 0 6px}
+  .book .subtitle{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;color:var(--muted);margin:0 0 6px}
+  .book .press{font-size:16px;color:var(--muted);margin:0 0 24px}
+  .rq{background:var(--soft);padding:16px 20px;border-radius:6px;margin:0 0 24px}
+  .rq b{display:block;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;color:var(--muted);margin-bottom:4px}
+  .rq span{font-size:19px;font-style:italic}
+  .themes{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+  .theme{padding:22px 0;border-top:1px solid var(--rule)}
+  .theme h4{font-size:20px;font-weight:600;margin:0 0 6px;color:var(--ink)}
+  .theme .q{font-style:italic;margin:0 0 8px}
+  .theme .f{font-size:16.5px;color:var(--muted);margin:0 0 10px}
+  .theme .papers{font-size:16px;margin:0;padding:0;list-style:none}
+  .theme .papers li{margin:3px 0}
+  .allpubs{display:inline-block;margin:34px 0 0;font-size:19px;font-weight:600;border-bottom:2px solid var(--accent)}
+  @media (max-width:760px){ .themes{grid-template-columns:1fr} .lead{font-size:19px} }
+
   footer{padding:30px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
 
   @media (max-width:760px){
@@ -155,26 +175,83 @@
 <section>
   <div class="wrap narrow">
     <h2>Research</h2>
-    <p class="license"><b>Permission to use my research.</b> You are welcome to use my papers and research for non-commercial purposes (research, teaching, study), with proper citation. Commercial use requires my written permission. For articles already published in journals, the publisher’s terms also apply.</p>
-    <div class="topics">
-      <div class="topic"><b>Russian economic growth</b><span>Long-run GDP per capita for the Russian Empire, 1690s–1880s</span></div>
-      <div class="topic"><b>Taxation &amp; fiscal regimes</b><span>The poll tax, tax compliance and state capacity</span></div>
-      <div class="topic"><b>Nobility &amp; elites</b><span>Aristocratic wealth, inequality and the fiscal history of European elites</span></div>
-      <div class="topic"><b>Women, wealth &amp; patriarchy</b><span>Female property and its consequences for the governance of the Empire</span></div>
-      <div class="topic"><b>Living standards &amp; serfdom</b><span>Wages, prices and inequality under serfdom</span></div>
-      <div class="topic"><b>Corruption &amp; the state</b><span>Extralegal payments and local agents of the state</span></div>
+    <p class="lead">I study how taxation, serfdom and the distribution of wealth shaped the economy of imperial Russia. My current book looks at women’s property and the persistence of patriarchy.</p>
+
+    <div class="book">
+      <p class="kicker">Book in progress · under contract with Princeton University Press</p>
+      <h2 class="booktitle">How Russian Women Chose Patriarchy</h2>
+      <p class="subtitle">Peer-Pressure, Rising Prosperity, and the Enlightenment Ideal</p>
+      <div class="rq"><b>Research question</b><span>Why did women in imperial Russia lose economic autonomy, and why did this shift occur among noblewomen decades before it reached peasant women?</span></div>
+      <p>In the 1820s, two women in the same Russian noble family had very different experiences of property ownership. Ekaterina Davydova ran her estates and bargained over every kopeck. A generation later, Aleksandra Davydova faced the loss of her estate after her husband mortgaged it without her knowledge or consent. The law governing women’s property had remained the same. What had changed was what families and communities expected women to do with the property they owned.</p>
+      <p>The book traces this shift among noblewomen and, several decades later, among peasant women before and after the abolition of serfdom. In the early nineteenth century, noblewomen controlled roughly 40 percent of noble wealth. They managed estates, participated in credit markets, and petitioned authorities in their own names. Under serfdom, peasant women exercised customary property rights, earned wages, and helped sustain their households. Both groups lived in communities that depended on women’s economic activity and expected them to contribute.</p>
+      <p>The book argues that peer pressure helped reverse those expectations. Among the nobility, Enlightenment ideals of domestic femininity spread through education, while the Napoleonic Wars elevated military heroism as a model of masculinity. After emancipation, rising literacy and universal conscription helped carry similar ideals into peasant villages. Where households could afford to forgo women’s earnings, communities that once expected women to work increasingly treated their withdrawal as a sign of respectability.</p>
+      <p style="margin-bottom:0">By comparing the two trajectories, the book shows how prosperity could make female dependence financially possible, while new ideas about femininity and masculinity made it socially desirable. The decades separating the two shifts reveal how the same force that once sustained women’s economic participation came to restrict it.</p>
     </div>
 
-    <h3 style="margin-top:44px">Book in progress</h3>
-    <ol class="pubs">
-      <li><span class="title">How Russian Women Chose Patriarchy: Peer-Pressure, Rising Prosperity, and the Enlightenment Ideal.</span> <span class="venue">Princeton University Press</span> (under contract).</li>
-    </ol>
+    <h3>Research themes</h3>
+    <div class="themes">
+      <div class="theme">
+        <h4>Russian economic growth</h4>
+        <p class="q">How rich was Russia before the 1880s, and why did it fall behind Western Europe?</p>
+        <p class="f">With Stephen Broadberry I built the first estimates of Russian GDP per capita for the 1690s–1880s. Strong growth before the 1760s let Russia catch up with northwest Europe; repeated reversals afterwards left income in the 1880s barely higher than two centuries earlier.</p>
+        <ul class="papers">
+          <li><a href="https://doi.org/10.1017/S0022050724000287">Catching-Up and Falling Behind</a> (<em>JEH</em>, 2024, open access)</li>
+          <li><a href="https://cepr.org/voxeu/columns/catching-and-falling-behind-russian-economic-growth-1690s-1880s">VoxEU column</a></li>
+        </ul>
+      </div>
+      <div class="theme">
+        <h4>Taxation and fiscal regimes</h4>
+        <p class="q">How could a state with a weak bureaucracy collect its taxes?</p>
+        <p class="f">Contrary to the image of chronic arrears, Russia collected more than 90 percent of the poll tax. When the income tax arrived in 1812, only 10–30 percent of aristocrats evaded it, because nobles had to declare their incomes in front of their peers.</p>
+        <ul class="papers">
+          <li><a href="https://hdl.handle.net/11585/968950">Peer Pressure</a> (<em>Economic History Review</em>, 2022)</li>
+          <li><a href="https://publications.hse.ru/view/115884417">Poll tax arrears, 1720s–1760s</a> (<em>Российская история</em>, 2013)</li>
+        </ul>
+      </div>
+      <div class="theme">
+        <h4>Living standards and serfdom</h4>
+        <p class="q">How extractive was serfdom, and how did it shape wages, prices and inequality?</p>
+        <p class="f">Using incomes of 7,399 households in Moscow province in 1811, we show that inequality approached its theoretical limit and that only 36 former serfs made it into the top 1 percent. Wage and price series compare serfs farming the land with peasants working in the city.</p>
+        <ul class="papers">
+          <li><a href="https://doi.org/10.1017/S0022050725101071">How Extractive Was Russian Serfdom?</a> (<em>JEH</em>, 2026, open access)</li>
+          <li><a href="https://doi.org/10.1410/115800">Should I Stay or Should I Go?</a> (<em>Rivista di Storia Economica</em>, 2024)</li>
+        </ul>
+      </div>
+      <div class="theme">
+        <h4>Women, wealth and patriarchy</h4>
+        <p class="q">Why did noblewomen withdraw from economic life when the law had not changed?</p>
+        <p class="f">Noblewomen controlled about 40 percent of noble wealth in the 1810s–20s, voted through male proxies in noble elections and managed estates and credit. By the 1850s their share had fallen to 15–20 percent.</p>
+        <ul class="papers">
+          <li><a href="https://www.ehes.org/wp/EHES_243.pdf">Wealth, Inequality, and Sex</a> (EHES Working Paper, 2023)</li>
+          <li><a href="https://publications.hse.ru/view/162559407">Noblewomen in noble elections</a> (<em>Российская история</em>, 2015)</li>
+        </ul>
+      </div>
+      <div class="theme">
+        <h4>Nobility and elites</h4>
+        <p class="q">How rich were Russian nobles, and how did they think about money?</p>
+        <p class="f">Noble tax returns reveal estates spread across many provinces, which means the number of “poor” nobles has been exaggerated. I also trace how nobles came to think about luxury, profit and personal finance.</p>
+        <ul class="papers">
+          <li><a href="https://history.jes.su/s207987840009536-8-1/">The structure of noble property in 1812</a> (<em>История</em>, 2020)</li>
+          <li><a href="https://hdl.handle.net/11585/968955">Luxury beyond Morals</a> (<em>JHET</em>, 2022)</li>
+        </ul>
+      </div>
+      <div class="theme">
+        <h4>Corruption and the state</h4>
+        <p class="q">How much did everyday bribery really cost Russians?</p>
+        <p class="f">Estate account books show that small payments to officials accompanied every contact with the state but were a light burden on peasants. Officials made their fortunes through more targeted extraction.</p>
+        <ul class="papers">
+          <li><a href="https://doi.org/10.1111/ehr.12666">Extralegal Payments to State Officials</a> (<em>Economic History Review</em>, 2019)</li>
+          <li><a href="https://publications.hse.ru/view/138967990">«В честь взяток не давать»</a> (<em>Российская история</em>, 2015)</li>
+        </ul>
+      </div>
+    </div>
 
-    <h3>Working papers</h3>
+    <a class="allpubs" href="publications.html">View all publications →</a>
+
+    <h3 style="margin-top:54px">Working papers</h3>
     <ol class="pubs">
       <li>with M. Suisse. <span class="title">“Ethnicity, Discrimination and Entry into Industry: Evidence from the Russian Empire.”</span></li>
-      <li><a class="title" href="https://www.ehes.org/wp/EHES_243.pdf">“Wealth, Inequality, and Sex: The Changes in Female and Male Wealth and Their Consequences for the Governance of the Russian Empire from the 1700s to the 1850s.”</a> <span class="venue">EHES Working Paper</span> No. 243, 2023.
-        <div class="tags"><a class="tag oa" href="https://www.ehes.org/wp/EHES_243.pdf">Free PDF</a></div></li>
+      <li><a class="title" href="https://www.ehes.org/wp/EHES_243.pdf">“Wealth, Inequality, and Sex: The Changes in Female and Male Wealth and Their Consequences for the Governance of the Russian Empire from the 1700s to the 1850s.”</a> <span class="venue">EHES Working Paper</span> No. 243, 2023.</li>
       <li><span class="title">“Institutions in Russia under the Ancien Régime (1725–1861): Taxation, Property, and Elections.”</span></li>
       <li><span class="title">“The Transfer of Knowledge under the Autocracy: How Did Danish Entrepreneurs Manage to Get Russian Money in the 19th and 20th Centuries?”</span></li>
     </ol>

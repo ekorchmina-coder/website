@@ -179,6 +179,33 @@
   .lg-o{width:11px;height:11px;border-radius:50%;border:2.5px solid #5D554D;background:#F8F5F0}
   .lg-f{width:28px;height:0;border-top:4px solid #8C2926;border-radius:2px}
 
+  .data-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:48px;align-items:start}
+  .data-side{position:sticky;top:90px}
+  .data-side figure{margin:0}
+  .data-side img{width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 18px 40px -24px rgba(36,33,29,.5);margin-bottom:10px}
+  @media (max-width:860px){ .data-grid{grid-template-columns:1fr;gap:28px} .data-side{position:static;order:-1;max-width:360px} }
+
+  .wide-research{max-width:1160px}
+  .research-grid{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:44px;align-items:start}
+  .research-side{position:sticky;top:84px}
+  .research-side .feature{margin:0;padding:22px 20px 16px}
+  .research-side .feature h3.ft{font-size:25px}
+  .research-side .feature .sub{font-size:16px}
+  .research-side .legend{font-size:13.5px;gap:6px 16px}
+  .research-side svg.ipf .minor,.research-side svg.ipf .zone2{display:none}
+  .research-side svg.ipf .lb,.research-side svg.ipf .tk{font-size:21px}
+  .research-side svg.ipf .ax{font-size:21px}
+  .research-side svg.ipf .ml{font-size:24px}
+  .research-side svg.ipf .ms{font-size:20px}
+  .research-side svg.ipf .zone{font-size:26px}
+  .chart-inline{display:none}
+  @media (max-width:960px){ .research-grid{grid-template-columns:1fr} .research-side{display:none} .chart-inline{display:block} }
+
+  .epigraph{margin:-6px 0 38px;padding:4px 0 4px 22px;border-left:3px solid var(--accent);max-width:640px}
+  .epigraph p{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:27px;line-height:1.3;color:var(--ink);margin:0 0 6px}
+  .epigraph cite{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-style:normal;font-size:14px;color:var(--muted)}
+  @media (max-width:760px){ .epigraph p{font-size:22px} }
+
   footer{padding:30px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
 
   @media (max-width:760px){

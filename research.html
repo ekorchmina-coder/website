@@ -179,6 +179,33 @@
   .lg-o{width:11px;height:11px;border-radius:50%;border:2.5px solid #5D554D;background:#F8F5F0}
   .lg-f{width:28px;height:0;border-top:4px solid #8C2926;border-radius:2px}
 
+  .data-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:48px;align-items:start}
+  .data-side{position:sticky;top:90px}
+  .data-side figure{margin:0}
+  .data-side img{width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 18px 40px -24px rgba(36,33,29,.5);margin-bottom:10px}
+  @media (max-width:860px){ .data-grid{grid-template-columns:1fr;gap:28px} .data-side{position:static;order:-1;max-width:360px} }
+
+  .wide-research{max-width:1160px}
+  .research-grid{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:44px;align-items:start}
+  .research-side{position:sticky;top:84px}
+  .research-side .feature{margin:0;padding:22px 20px 16px}
+  .research-side .feature h3.ft{font-size:25px}
+  .research-side .feature .sub{font-size:16px}
+  .research-side .legend{font-size:13.5px;gap:6px 16px}
+  .research-side svg.ipf .minor,.research-side svg.ipf .zone2{display:none}
+  .research-side svg.ipf .lb,.research-side svg.ipf .tk{font-size:21px}
+  .research-side svg.ipf .ax{font-size:21px}
+  .research-side svg.ipf .ml{font-size:24px}
+  .research-side svg.ipf .ms{font-size:20px}
+  .research-side svg.ipf .zone{font-size:26px}
+  .chart-inline{display:none}
+  @media (max-width:960px){ .research-grid{grid-template-columns:1fr} .research-side{display:none} .chart-inline{display:block} }
+
+  .epigraph{margin:-6px 0 38px;padding:4px 0 4px 22px;border-left:3px solid var(--accent);max-width:640px}
+  .epigraph p{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:27px;line-height:1.3;color:var(--ink);margin:0 0 6px}
+  .epigraph cite{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-style:normal;font-size:14px;color:var(--muted)}
+  @media (max-width:760px){ .epigraph p{font-size:22px} }
+
   footer{padding:30px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
 
   @media (max-width:760px){
@@ -213,8 +240,10 @@
 
 <main class="page-top">
 <section>
-  <div class="wrap narrow">
+  <div class="wrap wide-research">
     <h2>Research</h2>
+    <div class="research-grid">
+    <div class="research-main">
     <p class="lead">I study how taxation, serfdom and the distribution of wealth shaped the economy of imperial Russia. My current book looks at women’s property and the persistence of patriarchy.</p>
 
     <div class="book">
@@ -226,6 +255,75 @@
       <p>The book traces this shift among noblewomen and, several decades later, among peasant women before and after the abolition of serfdom. In the early nineteenth century, noblewomen controlled roughly 40 percent of noble wealth. They managed estates, participated in credit markets, and petitioned authorities in their own names. Under serfdom, peasant women exercised customary property rights, earned wages, and helped sustain their households. Both groups lived in communities that depended on women’s economic activity and expected them to contribute.</p>
       <p>The book argues that peer pressure helped reverse those expectations. Among the nobility, Enlightenment ideals of domestic femininity spread through education, while the Napoleonic Wars elevated military heroism as a model of masculinity. After emancipation, rising literacy and universal conscription helped carry similar ideals into peasant villages. Where households could afford to forgo women’s earnings, communities that once expected women to work increasingly treated their withdrawal as a sign of respectability.</p>
       <p style="margin-bottom:0">By comparing the two trajectories, the book shows how prosperity could make female dependence financially possible, while new ideas about femininity and masculinity made it socially desirable. The decades separating the two shifts reveal how the same force that once sustained women’s economic participation came to restrict it.</p>
+    </div>
+
+        <div class="feature chart-inline">
+      <h3 class="ft">How unequal was Moscow in 1811?</h3>
+      <p class="sub">Almost as unequal as a pre-industrial economy could possibly be. Beyond the curve, the poor would have fallen below subsistence.</p>
+      <div class="legend">
+        <span><i class="lg-m"></i>Moscow Province, 1811</span>
+        <span><i class="lg-o"></i>Other pre-industrial societies</span>
+        <span><i class="lg-f"></i>Maximum possible inequality</span>
+      </div>
+<svg class="ipf" viewBox="0 0 900 640" role="img" aria-labelledby="ipf-t-b ipf-d-b" xmlns="http://www.w3.org/2000/svg">
+<title id="ipf-t-b">Moscow Province in 1811 near the inequality possibility frontier</title>
+<desc id="ipf-d-b">Scatter of Gini index against income per capita for pre-industrial societies. Moscow Province 1811 lies close to the frontier of maximum feasible inequality.</desc>
+<defs>
+ <pattern id="hatch-b" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#8C2926" stroke-opacity=".16" stroke-width="4"/></pattern>
+ <radialGradient id="glow-b"><stop offset="0" stop-color="#8C2926" stop-opacity=".45"/><stop offset="1" stop-color="#8C2926" stop-opacity="0"/></radialGradient>
+ <clipPath id="plot-b"><rect x="86" y="40" width="784" height="520"/></clipPath>
+</defs>
+<line x1="86" x2="870" y1="560.0" y2="560.0" class="g"/>
+<text x="74" y="565.0" class="tk" text-anchor="end">20</text>
+<line x1="86" x2="870" y1="473.3" y2="473.3" class="g"/>
+<text x="74" y="478.3" class="tk" text-anchor="end">30</text>
+<line x1="86" x2="870" y1="386.7" y2="386.7" class="g"/>
+<text x="74" y="391.7" class="tk" text-anchor="end">40</text>
+<line x1="86" x2="870" y1="300.0" y2="300.0" class="g"/>
+<text x="74" y="305.0" class="tk" text-anchor="end">50</text>
+<line x1="86" x2="870" y1="213.3" y2="213.3" class="g"/>
+<text x="74" y="218.3" class="tk" text-anchor="end">60</text>
+<line x1="86" x2="870" y1="126.7" y2="126.7" class="g"/>
+<text x="74" y="131.7" class="tk" text-anchor="end">70</text>
+<line x1="86" x2="870" y1="40.0" y2="40.0" class="g"/>
+<text x="74" y="45.0" class="tk" text-anchor="end">80</text>
+<line y1="40" y2="560" x1="86.0" x2="86.0" class="g"/>
+<text y="586" x="86.0" class="tk" text-anchor="middle">200</text>
+<line y1="40" y2="560" x1="272.7" x2="272.7" class="g"/>
+<text y="586" x="272.7" class="tk" text-anchor="middle">700</text>
+<line y1="40" y2="560" x1="459.3" x2="459.3" class="g"/>
+<text y="586" x="459.3" class="tk" text-anchor="middle">1,200</text>
+<line y1="40" y2="560" x1="646.0" x2="646.0" class="g"/>
+<text y="586" x="646.0" class="tk" text-anchor="middle">1,700</text>
+<line y1="40" y2="560" x1="832.7" x2="832.7" class="g"/>
+<text y="586" x="832.7" class="tk" text-anchor="middle">2,200</text>
+<g clip-path="url(#plot-b)"><path d="M151.3,560.0 L153.2,550.9 L155.1,542.0 L156.9,533.3 L158.8,524.9 L160.7,516.7 L162.5,508.6 L164.4,500.8 L166.3,493.2 L168.1,485.7 L170.0,478.4 L171.9,471.3 L173.7,464.4 L175.6,457.6 L177.5,450.9 L179.3,444.4 L181.2,438.1 L183.1,431.9 L184.9,425.8 L186.8,419.9 L188.7,414.0 L190.5,408.3 L192.4,402.7 L194.3,397.3 L196.1,391.9 L198.0,386.7 L199.9,381.5 L201.7,376.5 L203.6,371.5 L205.5,366.7 L207.3,361.9 L209.2,357.2 L211.1,352.6 L212.9,348.1 L214.8,343.7 L216.7,339.4 L218.5,335.1 L220.4,331.0 L222.3,326.8 L224.1,322.8 L226.0,318.8 L227.9,314.9 L229.7,311.1 L231.6,307.3 L233.5,303.6 L235.3,300.0 L237.2,296.4 L239.1,292.9 L240.9,289.4 L242.8,286.0 L244.7,282.7 L246.5,279.4 L248.4,276.1 L250.3,272.9 L252.1,269.8 L254.0,266.7 L255.9,263.6 L257.7,260.6 L259.6,257.6 L261.5,254.7 L263.3,251.9 L265.2,249.0 L267.1,246.2 L268.9,243.5 L270.8,240.8 L272.7,238.1 L274.5,235.5 L276.4,232.9 L278.3,230.3 L280.1,227.8 L282.0,225.3 L283.9,222.8 L285.7,220.4 L287.6,218.0 L289.5,215.7 L291.3,213.3 L293.2,211.0 L295.1,208.8 L296.9,206.5 L298.8,204.3 L300.7,202.2 L302.5,200.0 L304.4,197.9 L306.3,195.8 L308.1,193.7 L310.0,191.7 L311.9,189.6 L313.7,187.7 L315.6,185.7 L317.5,183.7 L319.3,181.8 L321.2,179.9 L323.1,178.0 L324.9,176.2 L326.8,174.4 L328.7,172.5 L330.5,170.8 L332.4,169.0 L334.3,167.2 L336.1,165.5 L338.0,163.8 L339.9,162.1 L341.7,160.5 L343.6,158.8 L345.5,157.2 L347.3,155.6 L349.2,154.0 L351.1,152.4 L352.9,150.8 L354.8,149.3 L356.7,147.7 L358.5,146.2 L360.4,144.7 L362.3,143.3 L364.1,141.8 L366.0,140.4 L367.9,138.9 L369.7,137.5 L371.6,136.1 L373.5,134.7 L375.3,133.3 L377.2,132.0 L379.1,130.6 L380.9,129.3 L382.8,128.0 L384.7,126.7 L386.5,125.4 L388.4,124.1 L390.3,122.8 L392.1,121.6 L394.0,120.3 L395.9,119.1 L397.7,117.9 L399.6,116.7 L401.5,115.5 L403.3,114.3 L405.2,113.1 L407.1,111.9 L408.9,110.8 L410.8,109.7 L412.7,108.5 L414.5,107.4 L416.4,106.3 L418.3,105.2 L420.1,104.1 L422.0,103.0 L423.9,102.0 L425.7,100.9 L427.6,99.9 L429.5,98.8 L431.3,97.8 L433.2,96.8 L435.1,95.7 L436.9,94.7 L438.8,93.7 L440.7,92.8 L442.5,91.8 L444.4,90.8 L446.3,89.8 L448.1,88.9 L450.0,87.9 L451.9,87.0 L453.7,86.1 L455.6,85.2 L457.5,84.2 L459.3,83.3 L461.2,82.4 L463.1,81.5 L464.9,80.7 L466.8,79.8 L468.7,78.9 L470.5,78.0 L472.4,77.2 L474.3,76.3 L476.1,75.5 L478.0,74.7 L479.9,73.8 L481.7,73.0 L483.6,72.2 L485.5,71.4 L487.3,70.6 L489.2,69.8 L491.1,69.0 L492.9,68.2 L494.8,67.4 L496.7,66.7 L498.5,65.9 L500.4,65.1 L502.3,64.4 L504.1,63.6 L506.0,62.9 L507.9,62.2 L509.7,61.4 L511.6,60.7 L513.5,60.0 L515.3,59.3 L517.2,58.5 L519.1,57.8 L520.9,57.1 L522.8,56.4 L524.7,55.8 L526.5,55.1 L528.4,54.4 L530.3,53.7 L532.1,53.0 L534.0,52.4 L535.9,51.7 L537.7,51.1 L539.6,50.4 L541.5,49.8 L543.3,49.1 L545.2,48.5 L547.1,47.9 L548.9,47.2 L550.8,46.6 L552.7,46.0 L554.5,45.4 L556.4,44.7 L558.3,44.1 L560.1,43.5 L562.0,42.9 L563.9,42.3 L565.7,41.8 L567.6,41.2 L569.5,40.6 L571.3,40.0 L571.3,40.0 L86.0,40.0 L86.0,560.0 Z" fill="url(#hatch-b)"/><path d="M151.3,560.0 L153.2,550.9 L155.1,542.0 L156.9,533.3 L158.8,524.9 L160.7,516.7 L162.5,508.6 L164.4,500.8 L166.3,493.2 L168.1,485.7 L170.0,478.4 L171.9,471.3 L173.7,464.4 L175.6,457.6 L177.5,450.9 L179.3,444.4 L181.2,438.1 L183.1,431.9 L184.9,425.8 L186.8,419.9 L188.7,414.0 L190.5,408.3 L192.4,402.7 L194.3,397.3 L196.1,391.9 L198.0,386.7 L199.9,381.5 L201.7,376.5 L203.6,371.5 L205.5,366.7 L207.3,361.9 L209.2,357.2 L211.1,352.6 L212.9,348.1 L214.8,343.7 L216.7,339.4 L218.5,335.1 L220.4,331.0 L222.3,326.8 L224.1,322.8 L226.0,318.8 L227.9,314.9 L229.7,311.1 L231.6,307.3 L233.5,303.6 L235.3,300.0 L237.2,296.4 L239.1,292.9 L240.9,289.4 L242.8,286.0 L244.7,282.7 L246.5,279.4 L248.4,276.1 L250.3,272.9 L252.1,269.8 L254.0,266.7 L255.9,263.6 L257.7,260.6 L259.6,257.6 L261.5,254.7 L263.3,251.9 L265.2,249.0 L267.1,246.2 L268.9,243.5 L270.8,240.8 L272.7,238.1 L274.5,235.5 L276.4,232.9 L278.3,230.3 L280.1,227.8 L282.0,225.3 L283.9,222.8 L285.7,220.4 L287.6,218.0 L289.5,215.7 L291.3,213.3 L293.2,211.0 L295.1,208.8 L296.9,206.5 L298.8,204.3 L300.7,202.2 L302.5,200.0 L304.4,197.9 L306.3,195.8 L308.1,193.7 L310.0,191.7 L311.9,189.6 L313.7,187.7 L315.6,185.7 L317.5,183.7 L319.3,181.8 L321.2,179.9 L323.1,178.0 L324.9,176.2 L326.8,174.4 L328.7,172.5 L330.5,170.8 L332.4,169.0 L334.3,167.2 L336.1,165.5 L338.0,163.8 L339.9,162.1 L341.7,160.5 L343.6,158.8 L345.5,157.2 L347.3,155.6 L349.2,154.0 L351.1,152.4 L352.9,150.8 L354.8,149.3 L356.7,147.7 L358.5,146.2 L360.4,144.7 L362.3,143.3 L364.1,141.8 L366.0,140.4 L367.9,138.9 L369.7,137.5 L371.6,136.1 L373.5,134.7 L375.3,133.3 L377.2,132.0 L379.1,130.6 L380.9,129.3 L382.8,128.0 L384.7,126.7 L386.5,125.4 L388.4,124.1 L390.3,122.8 L392.1,121.6 L394.0,120.3 L395.9,119.1 L397.7,117.9 L399.6,116.7 L401.5,115.5 L403.3,114.3 L405.2,113.1 L407.1,111.9 L408.9,110.8 L410.8,109.7 L412.7,108.5 L414.5,107.4 L416.4,106.3 L418.3,105.2 L420.1,104.1 L422.0,103.0 L423.9,102.0 L425.7,100.9 L427.6,99.9 L429.5,98.8 L431.3,97.8 L433.2,96.8 L435.1,95.7 L436.9,94.7 L438.8,93.7 L440.7,92.8 L442.5,91.8 L444.4,90.8 L446.3,89.8 L448.1,88.9 L450.0,87.9 L451.9,87.0 L453.7,86.1 L455.6,85.2 L457.5,84.2 L459.3,83.3 L461.2,82.4 L463.1,81.5 L464.9,80.7 L466.8,79.8 L468.7,78.9 L470.5,78.0 L472.4,77.2 L474.3,76.3 L476.1,75.5 L478.0,74.7 L479.9,73.8 L481.7,73.0 L483.6,72.2 L485.5,71.4 L487.3,70.6 L489.2,69.8 L491.1,69.0 L492.9,68.2 L494.8,67.4 L496.7,66.7 L498.5,65.9 L500.4,65.1 L502.3,64.4 L504.1,63.6 L506.0,62.9 L507.9,62.2 L509.7,61.4 L511.6,60.7 L513.5,60.0 L515.3,59.3 L517.2,58.5 L519.1,57.8 L520.9,57.1 L522.8,56.4 L524.7,55.8 L526.5,55.1 L528.4,54.4 L530.3,53.7 L532.1,53.0 L534.0,52.4 L535.9,51.7 L537.7,51.1 L539.6,50.4 L541.5,49.8 L543.3,49.1 L545.2,48.5 L547.1,47.9 L548.9,47.2 L550.8,46.6 L552.7,46.0 L554.5,45.4 L556.4,44.7 L558.3,44.1 L560.1,43.5 L562.0,42.9 L563.9,42.3 L565.7,41.8 L567.6,41.2 L569.5,40.6 L571.3,40.0 L571.3,40.0 L86.0,40.0 L86.0,560.0 Z" fill="#8C2926" fill-opacity=".05"/>
+<path d="M151.3,560.0 L153.2,550.9 L155.1,542.0 L156.9,533.3 L158.8,524.9 L160.7,516.7 L162.5,508.6 L164.4,500.8 L166.3,493.2 L168.1,485.7 L170.0,478.4 L171.9,471.3 L173.7,464.4 L175.6,457.6 L177.5,450.9 L179.3,444.4 L181.2,438.1 L183.1,431.9 L184.9,425.8 L186.8,419.9 L188.7,414.0 L190.5,408.3 L192.4,402.7 L194.3,397.3 L196.1,391.9 L198.0,386.7 L199.9,381.5 L201.7,376.5 L203.6,371.5 L205.5,366.7 L207.3,361.9 L209.2,357.2 L211.1,352.6 L212.9,348.1 L214.8,343.7 L216.7,339.4 L218.5,335.1 L220.4,331.0 L222.3,326.8 L224.1,322.8 L226.0,318.8 L227.9,314.9 L229.7,311.1 L231.6,307.3 L233.5,303.6 L235.3,300.0 L237.2,296.4 L239.1,292.9 L240.9,289.4 L242.8,286.0 L244.7,282.7 L246.5,279.4 L248.4,276.1 L250.3,272.9 L252.1,269.8 L254.0,266.7 L255.9,263.6 L257.7,260.6 L259.6,257.6 L261.5,254.7 L263.3,251.9 L265.2,249.0 L267.1,246.2 L268.9,243.5 L270.8,240.8 L272.7,238.1 L274.5,235.5 L276.4,232.9 L278.3,230.3 L280.1,227.8 L282.0,225.3 L283.9,222.8 L285.7,220.4 L287.6,218.0 L289.5,215.7 L291.3,213.3 L293.2,211.0 L295.1,208.8 L296.9,206.5 L298.8,204.3 L300.7,202.2 L302.5,200.0 L304.4,197.9 L306.3,195.8 L308.1,193.7 L310.0,191.7 L311.9,189.6 L313.7,187.7 L315.6,185.7 L317.5,183.7 L319.3,181.8 L321.2,179.9 L323.1,178.0 L324.9,176.2 L326.8,174.4 L328.7,172.5 L330.5,170.8 L332.4,169.0 L334.3,167.2 L336.1,165.5 L338.0,163.8 L339.9,162.1 L341.7,160.5 L343.6,158.8 L345.5,157.2 L347.3,155.6 L349.2,154.0 L351.1,152.4 L352.9,150.8 L354.8,149.3 L356.7,147.7 L358.5,146.2 L360.4,144.7 L362.3,143.3 L364.1,141.8 L366.0,140.4 L367.9,138.9 L369.7,137.5 L371.6,136.1 L373.5,134.7 L375.3,133.3 L377.2,132.0 L379.1,130.6 L380.9,129.3 L382.8,128.0 L384.7,126.7 L386.5,125.4 L388.4,124.1 L390.3,122.8 L392.1,121.6 L394.0,120.3 L395.9,119.1 L397.7,117.9 L399.6,116.7 L401.5,115.5 L403.3,114.3 L405.2,113.1 L407.1,111.9 L408.9,110.8 L410.8,109.7 L412.7,108.5 L414.5,107.4 L416.4,106.3 L418.3,105.2 L420.1,104.1 L422.0,103.0 L423.9,102.0 L425.7,100.9 L427.6,99.9 L429.5,98.8 L431.3,97.8 L433.2,96.8 L435.1,95.7 L436.9,94.7 L438.8,93.7 L440.7,92.8 L442.5,91.8 L444.4,90.8 L446.3,89.8 L448.1,88.9 L450.0,87.9 L451.9,87.0 L453.7,86.1 L455.6,85.2 L457.5,84.2 L459.3,83.3 L461.2,82.4 L463.1,81.5 L464.9,80.7 L466.8,79.8 L468.7,78.9 L470.5,78.0 L472.4,77.2 L474.3,76.3 L476.1,75.5 L478.0,74.7 L479.9,73.8 L481.7,73.0 L483.6,72.2 L485.5,71.4 L487.3,70.6 L489.2,69.8 L491.1,69.0 L492.9,68.2 L494.8,67.4 L496.7,66.7 L498.5,65.9 L500.4,65.1 L502.3,64.4 L504.1,63.6 L506.0,62.9 L507.9,62.2 L509.7,61.4 L511.6,60.7 L513.5,60.0 L515.3,59.3 L517.2,58.5 L519.1,57.8 L520.9,57.1 L522.8,56.4 L524.7,55.8 L526.5,55.1 L528.4,54.4 L530.3,53.7 L532.1,53.0 L534.0,52.4 L535.9,51.7 L537.7,51.1 L539.6,50.4 L541.5,49.8 L543.3,49.1 L545.2,48.5 L547.1,47.9 L548.9,47.2 L550.8,46.6 L552.7,46.0 L554.5,45.4 L556.4,44.7 L558.3,44.1 L560.1,43.5 L562.0,42.9 L563.9,42.3 L565.7,41.8 L567.6,41.2 L569.5,40.6 L571.3,40.0 L571.3,40.0" class="fr"/></g>
+<text x="135" y="92" class="zone">Beyond the limit</text>
+<text x="135" y="112" class="zone2">the poor would fall</text>
+<text x="135" y="130" class="zone2">below subsistence</text>
+<g class="pt"><title>Nueva España 1790: income per capita ≈ $745, Gini ≈ 63.5</title><circle cx="289.5" cy="183.0" r="7" class="dot"/><text x="277.5" y="169.0" text-anchor="end" class="lb">Nueva España 1790</text></g>
+<g class="pt"><title>Holland 1732: income per capita ≈ $2,050, Gini ≈ 61</title><circle cx="776.7" cy="204.7" r="7" class="dot"/><text x="776.7" y="186.7" text-anchor="middle" class="lb">Holland 1732</text></g>
+<g class="pt"><title>Holland 1561: income per capita ≈ $1,145, Gini ≈ 56</title><circle cx="438.8" cy="248.0" r="7" class="dot"/><text x="450.8" y="242.0" text-anchor="start" class="lb minor">Holland 1561</text></g>
+<g class="pt"><title>France 1788: income per capita ≈ $1,150, Gini ≈ 54.5</title><circle cx="440.7" cy="261.0" r="7" class="dot"/><text x="452.7" y="273.0" text-anchor="start" class="lb">France 1788</text></g>
+<g class="pt"><title>Cracow 1578: income per capita ≈ $795, Gini ≈ 53</title><circle cx="308.1" cy="274.0" r="7" class="dot"/><text x="322.1" y="278.0" text-anchor="start" class="lb minor">Cracow 1578</text></g>
+<g class="pt"><title>Old Castile 1752: income per capita ≈ $740, Gini ≈ 52.3</title><circle cx="287.6" cy="280.1" r="7" class="dot"/><text x="273.6" y="290.1" text-anchor="end" class="lb minor">Old Castile 1752</text></g>
+<g class="pt"><title>England/Wales 1801–3: income per capita ≈ $2,025, Gini ≈ 51.2</title><circle cx="767.3" cy="289.6" r="7" class="dot"/><text x="767.3" y="315.6" text-anchor="middle" class="lb">England/Wales 1801–3</text></g>
+<g class="pt"><title>Tuscany 1427: income per capita ≈ $1,000, Gini ≈ 46</title><circle cx="384.7" cy="334.7" r="7" class="dot"/><text x="398.7" y="339.7" text-anchor="start" class="lb minor">Tuscany 1427</text></g>
+<g class="pt"><title>England/Wales 1688: income per capita ≈ $1,420, Gini ≈ 45</title><circle cx="541.5" cy="343.3" r="7" class="dot"/><text x="555.5" y="348.3" text-anchor="start" class="lb">England/Wales 1688</text></g>
+<g class="pt"><title>Byzantium 1000: income per capita ≈ $530, Gini ≈ 41</title><circle cx="209.2" cy="378.0" r="7" class="dot"/><text x="223.2" y="372.0" text-anchor="start" class="lb minor">Byzantium 1000</text></g>
+<g class="pt"><title>Mughal India 1750: income per capita ≈ $530, Gini ≈ 38.5</title><circle cx="209.2" cy="399.7" r="7" class="dot"/><text x="195.2" y="405.7" text-anchor="end" class="lb minor">Mughal India 1750</text></g>
+<g class="pt"><title>Brazil 1872: income per capita ≈ $715, Gini ≈ 38.7</title><circle cx="278.3" cy="397.9" r="7" class="dot"/><text x="292.3" y="402.9" text-anchor="start" class="lb minor">Brazil 1872</text></g>
+<g class="pt"><title>England/Wales 1290: income per capita ≈ $640, Gini ≈ 35.3</title><circle cx="250.3" cy="427.4" r="7" class="dot"/><text x="264.3" y="437.4" text-anchor="start" class="lb minor">England/Wales 1290</text></g>
+<g class="pt"><title>Bihar (India) 1807: income per capita ≈ $530, Gini ≈ 31</title><circle cx="209.2" cy="464.7" r="7" class="dot"/><text x="223.2" y="469.7" text-anchor="start" class="lb minor">Bihar (India) 1807</text></g>
+<g class="pt"><title>Naples 1811: income per capita ≈ $740, Gini ≈ 28</title><circle cx="287.6" cy="490.7" r="7" class="dot"/><text x="301.6" y="495.7" text-anchor="start" class="lb">Naples 1811</text></g>
+<g class="pt"><title>China 1880: income per capita ≈ $540, Gini ≈ 24</title><circle cx="212.9" cy="525.3" r="7" class="dot"/><text x="226.9" y="530.3" text-anchor="start" class="lb">China 1880</text></g>
+<g class="mos"><title>Moscow 1811 (national income): income per capita ≈ $1,030, Gini ≈ 65</title><circle cx="395.9" cy="170.0" r="30" fill="url(#glow-b)"/><circle cx="395.9" cy="170.0" r="11" class="pulse"/><circle cx="395.9" cy="170.0" r="10" class="mdot"/><text x="411.9" y="144.0" text-anchor="start" class="ml">Moscow 1811</text><text x="411.9" y="163.0" text-anchor="start" class="ms">national income</text></g>
+<g class="mos"><title>Moscow 1811 (provincial income): income per capita ≈ $780, Gini ≈ 57</title><circle cx="302.5" cy="239.3" r="30" fill="url(#glow-b)"/><circle cx="302.5" cy="239.3" r="11" class="pulse"/><circle cx="302.5" cy="239.3" r="10" class="mdot"/><text x="284.5" y="217.3" text-anchor="end" class="ml">Moscow 1811</text><text x="284.5" y="236.3" text-anchor="end" class="ms">provincial income</text></g>
+<text x="478" y="616" class="ax" text-anchor="middle">Income per capita (1990 international dollars)</text>
+<text transform="translate(22 300) rotate(-90)" class="ax" text-anchor="middle">Gini index</text>
+</svg>
+      <p class="cap">Figure 7 from Korchmina and Malinowski, <a href="https://doi.org/10.1017/S0022050725101071">“How Extractive Was Russian Serfdom?”</a> (<em>JEH</em>, 2026), redrawn and “improved” with AI. Comparison societies from Milanovic, Lindert and Williamson (2011). <a href="https://doi.org/10.3886/ICPSR301023.V1">Download the Moscow data</a>.</p>
     </div>
 
     <h3>Research themes</h3>
@@ -301,6 +399,78 @@
       <li><span class="title">“Living Standards in Russia in Regional and Historical Perspective.”</span></li>
       <li>with T. Valetov and R. Konchakov. <span class="title">“A New Russian Price Index for the 19th Century.”</span></li>
     </ol>
+    </div>
+    <aside class="research-side">
+        <div class="feature chart-side">
+      <h3 class="ft">How unequal was Moscow in 1811?</h3>
+      <p class="sub">Almost as unequal as a pre-industrial economy could possibly be. Beyond the curve, the poor would have fallen below subsistence.</p>
+      <div class="legend">
+        <span><i class="lg-m"></i>Moscow Province, 1811</span>
+        <span><i class="lg-o"></i>Other pre-industrial societies</span>
+        <span><i class="lg-f"></i>Maximum possible inequality</span>
+      </div>
+<svg class="ipf" viewBox="0 0 900 640" role="img" aria-labelledby="ipf-t-a ipf-d-a" xmlns="http://www.w3.org/2000/svg">
+<title id="ipf-t-a">Moscow Province in 1811 near the inequality possibility frontier</title>
+<desc id="ipf-d-a">Scatter of Gini index against income per capita for pre-industrial societies. Moscow Province 1811 lies close to the frontier of maximum feasible inequality.</desc>
+<defs>
+ <pattern id="hatch-a" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#8C2926" stroke-opacity=".16" stroke-width="4"/></pattern>
+ <radialGradient id="glow-a"><stop offset="0" stop-color="#8C2926" stop-opacity=".45"/><stop offset="1" stop-color="#8C2926" stop-opacity="0"/></radialGradient>
+ <clipPath id="plot-a"><rect x="86" y="40" width="784" height="520"/></clipPath>
+</defs>
+<line x1="86" x2="870" y1="560.0" y2="560.0" class="g"/>
+<text x="74" y="565.0" class="tk" text-anchor="end">20</text>
+<line x1="86" x2="870" y1="473.3" y2="473.3" class="g"/>
+<text x="74" y="478.3" class="tk" text-anchor="end">30</text>
+<line x1="86" x2="870" y1="386.7" y2="386.7" class="g"/>
+<text x="74" y="391.7" class="tk" text-anchor="end">40</text>
+<line x1="86" x2="870" y1="300.0" y2="300.0" class="g"/>
+<text x="74" y="305.0" class="tk" text-anchor="end">50</text>
+<line x1="86" x2="870" y1="213.3" y2="213.3" class="g"/>
+<text x="74" y="218.3" class="tk" text-anchor="end">60</text>
+<line x1="86" x2="870" y1="126.7" y2="126.7" class="g"/>
+<text x="74" y="131.7" class="tk" text-anchor="end">70</text>
+<line x1="86" x2="870" y1="40.0" y2="40.0" class="g"/>
+<text x="74" y="45.0" class="tk" text-anchor="end">80</text>
+<line y1="40" y2="560" x1="86.0" x2="86.0" class="g"/>
+<text y="586" x="86.0" class="tk" text-anchor="middle">200</text>
+<line y1="40" y2="560" x1="272.7" x2="272.7" class="g"/>
+<text y="586" x="272.7" class="tk" text-anchor="middle">700</text>
+<line y1="40" y2="560" x1="459.3" x2="459.3" class="g"/>
+<text y="586" x="459.3" class="tk" text-anchor="middle">1,200</text>
+<line y1="40" y2="560" x1="646.0" x2="646.0" class="g"/>
+<text y="586" x="646.0" class="tk" text-anchor="middle">1,700</text>
+<line y1="40" y2="560" x1="832.7" x2="832.7" class="g"/>
+<text y="586" x="832.7" class="tk" text-anchor="middle">2,200</text>
+<g clip-path="url(#plot-a)"><path d="M151.3,560.0 L153.2,550.9 L155.1,542.0 L156.9,533.3 L158.8,524.9 L160.7,516.7 L162.5,508.6 L164.4,500.8 L166.3,493.2 L168.1,485.7 L170.0,478.4 L171.9,471.3 L173.7,464.4 L175.6,457.6 L177.5,450.9 L179.3,444.4 L181.2,438.1 L183.1,431.9 L184.9,425.8 L186.8,419.9 L188.7,414.0 L190.5,408.3 L192.4,402.7 L194.3,397.3 L196.1,391.9 L198.0,386.7 L199.9,381.5 L201.7,376.5 L203.6,371.5 L205.5,366.7 L207.3,361.9 L209.2,357.2 L211.1,352.6 L212.9,348.1 L214.8,343.7 L216.7,339.4 L218.5,335.1 L220.4,331.0 L222.3,326.8 L224.1,322.8 L226.0,318.8 L227.9,314.9 L229.7,311.1 L231.6,307.3 L233.5,303.6 L235.3,300.0 L237.2,296.4 L239.1,292.9 L240.9,289.4 L242.8,286.0 L244.7,282.7 L246.5,279.4 L248.4,276.1 L250.3,272.9 L252.1,269.8 L254.0,266.7 L255.9,263.6 L257.7,260.6 L259.6,257.6 L261.5,254.7 L263.3,251.9 L265.2,249.0 L267.1,246.2 L268.9,243.5 L270.8,240.8 L272.7,238.1 L274.5,235.5 L276.4,232.9 L278.3,230.3 L280.1,227.8 L282.0,225.3 L283.9,222.8 L285.7,220.4 L287.6,218.0 L289.5,215.7 L291.3,213.3 L293.2,211.0 L295.1,208.8 L296.9,206.5 L298.8,204.3 L300.7,202.2 L302.5,200.0 L304.4,197.9 L306.3,195.8 L308.1,193.7 L310.0,191.7 L311.9,189.6 L313.7,187.7 L315.6,185.7 L317.5,183.7 L319.3,181.8 L321.2,179.9 L323.1,178.0 L324.9,176.2 L326.8,174.4 L328.7,172.5 L330.5,170.8 L332.4,169.0 L334.3,167.2 L336.1,165.5 L338.0,163.8 L339.9,162.1 L341.7,160.5 L343.6,158.8 L345.5,157.2 L347.3,155.6 L349.2,154.0 L351.1,152.4 L352.9,150.8 L354.8,149.3 L356.7,147.7 L358.5,146.2 L360.4,144.7 L362.3,143.3 L364.1,141.8 L366.0,140.4 L367.9,138.9 L369.7,137.5 L371.6,136.1 L373.5,134.7 L375.3,133.3 L377.2,132.0 L379.1,130.6 L380.9,129.3 L382.8,128.0 L384.7,126.7 L386.5,125.4 L388.4,124.1 L390.3,122.8 L392.1,121.6 L394.0,120.3 L395.9,119.1 L397.7,117.9 L399.6,116.7 L401.5,115.5 L403.3,114.3 L405.2,113.1 L407.1,111.9 L408.9,110.8 L410.8,109.7 L412.7,108.5 L414.5,107.4 L416.4,106.3 L418.3,105.2 L420.1,104.1 L422.0,103.0 L423.9,102.0 L425.7,100.9 L427.6,99.9 L429.5,98.8 L431.3,97.8 L433.2,96.8 L435.1,95.7 L436.9,94.7 L438.8,93.7 L440.7,92.8 L442.5,91.8 L444.4,90.8 L446.3,89.8 L448.1,88.9 L450.0,87.9 L451.9,87.0 L453.7,86.1 L455.6,85.2 L457.5,84.2 L459.3,83.3 L461.2,82.4 L463.1,81.5 L464.9,80.7 L466.8,79.8 L468.7,78.9 L470.5,78.0 L472.4,77.2 L474.3,76.3 L476.1,75.5 L478.0,74.7 L479.9,73.8 L481.7,73.0 L483.6,72.2 L485.5,71.4 L487.3,70.6 L489.2,69.8 L491.1,69.0 L492.9,68.2 L494.8,67.4 L496.7,66.7 L498.5,65.9 L500.4,65.1 L502.3,64.4 L504.1,63.6 L506.0,62.9 L507.9,62.2 L509.7,61.4 L511.6,60.7 L513.5,60.0 L515.3,59.3 L517.2,58.5 L519.1,57.8 L520.9,57.1 L522.8,56.4 L524.7,55.8 L526.5,55.1 L528.4,54.4 L530.3,53.7 L532.1,53.0 L534.0,52.4 L535.9,51.7 L537.7,51.1 L539.6,50.4 L541.5,49.8 L543.3,49.1 L545.2,48.5 L547.1,47.9 L548.9,47.2 L550.8,46.6 L552.7,46.0 L554.5,45.4 L556.4,44.7 L558.3,44.1 L560.1,43.5 L562.0,42.9 L563.9,42.3 L565.7,41.8 L567.6,41.2 L569.5,40.6 L571.3,40.0 L571.3,40.0 L86.0,40.0 L86.0,560.0 Z" fill="url(#hatch-a)"/><path d="M151.3,560.0 L153.2,550.9 L155.1,542.0 L156.9,533.3 L158.8,524.9 L160.7,516.7 L162.5,508.6 L164.4,500.8 L166.3,493.2 L168.1,485.7 L170.0,478.4 L171.9,471.3 L173.7,464.4 L175.6,457.6 L177.5,450.9 L179.3,444.4 L181.2,438.1 L183.1,431.9 L184.9,425.8 L186.8,419.9 L188.7,414.0 L190.5,408.3 L192.4,402.7 L194.3,397.3 L196.1,391.9 L198.0,386.7 L199.9,381.5 L201.7,376.5 L203.6,371.5 L205.5,366.7 L207.3,361.9 L209.2,357.2 L211.1,352.6 L212.9,348.1 L214.8,343.7 L216.7,339.4 L218.5,335.1 L220.4,331.0 L222.3,326.8 L224.1,322.8 L226.0,318.8 L227.9,314.9 L229.7,311.1 L231.6,307.3 L233.5,303.6 L235.3,300.0 L237.2,296.4 L239.1,292.9 L240.9,289.4 L242.8,286.0 L244.7,282.7 L246.5,279.4 L248.4,276.1 L250.3,272.9 L252.1,269.8 L254.0,266.7 L255.9,263.6 L257.7,260.6 L259.6,257.6 L261.5,254.7 L263.3,251.9 L265.2,249.0 L267.1,246.2 L268.9,243.5 L270.8,240.8 L272.7,238.1 L274.5,235.5 L276.4,232.9 L278.3,230.3 L280.1,227.8 L282.0,225.3 L283.9,222.8 L285.7,220.4 L287.6,218.0 L289.5,215.7 L291.3,213.3 L293.2,211.0 L295.1,208.8 L296.9,206.5 L298.8,204.3 L300.7,202.2 L302.5,200.0 L304.4,197.9 L306.3,195.8 L308.1,193.7 L310.0,191.7 L311.9,189.6 L313.7,187.7 L315.6,185.7 L317.5,183.7 L319.3,181.8 L321.2,179.9 L323.1,178.0 L324.9,176.2 L326.8,174.4 L328.7,172.5 L330.5,170.8 L332.4,169.0 L334.3,167.2 L336.1,165.5 L338.0,163.8 L339.9,162.1 L341.7,160.5 L343.6,158.8 L345.5,157.2 L347.3,155.6 L349.2,154.0 L351.1,152.4 L352.9,150.8 L354.8,149.3 L356.7,147.7 L358.5,146.2 L360.4,144.7 L362.3,143.3 L364.1,141.8 L366.0,140.4 L367.9,138.9 L369.7,137.5 L371.6,136.1 L373.5,134.7 L375.3,133.3 L377.2,132.0 L379.1,130.6 L380.9,129.3 L382.8,128.0 L384.7,126.7 L386.5,125.4 L388.4,124.1 L390.3,122.8 L392.1,121.6 L394.0,120.3 L395.9,119.1 L397.7,117.9 L399.6,116.7 L401.5,115.5 L403.3,114.3 L405.2,113.1 L407.1,111.9 L408.9,110.8 L410.8,109.7 L412.7,108.5 L414.5,107.4 L416.4,106.3 L418.3,105.2 L420.1,104.1 L422.0,103.0 L423.9,102.0 L425.7,100.9 L427.6,99.9 L429.5,98.8 L431.3,97.8 L433.2,96.8 L435.1,95.7 L436.9,94.7 L438.8,93.7 L440.7,92.8 L442.5,91.8 L444.4,90.8 L446.3,89.8 L448.1,88.9 L450.0,87.9 L451.9,87.0 L453.7,86.1 L455.6,85.2 L457.5,84.2 L459.3,83.3 L461.2,82.4 L463.1,81.5 L464.9,80.7 L466.8,79.8 L468.7,78.9 L470.5,78.0 L472.4,77.2 L474.3,76.3 L476.1,75.5 L478.0,74.7 L479.9,73.8 L481.7,73.0 L483.6,72.2 L485.5,71.4 L487.3,70.6 L489.2,69.8 L491.1,69.0 L492.9,68.2 L494.8,67.4 L496.7,66.7 L498.5,65.9 L500.4,65.1 L502.3,64.4 L504.1,63.6 L506.0,62.9 L507.9,62.2 L509.7,61.4 L511.6,60.7 L513.5,60.0 L515.3,59.3 L517.2,58.5 L519.1,57.8 L520.9,57.1 L522.8,56.4 L524.7,55.8 L526.5,55.1 L528.4,54.4 L530.3,53.7 L532.1,53.0 L534.0,52.4 L535.9,51.7 L537.7,51.1 L539.6,50.4 L541.5,49.8 L543.3,49.1 L545.2,48.5 L547.1,47.9 L548.9,47.2 L550.8,46.6 L552.7,46.0 L554.5,45.4 L556.4,44.7 L558.3,44.1 L560.1,43.5 L562.0,42.9 L563.9,42.3 L565.7,41.8 L567.6,41.2 L569.5,40.6 L571.3,40.0 L571.3,40.0 L86.0,40.0 L86.0,560.0 Z" fill="#8C2926" fill-opacity=".05"/>
+<path d="M151.3,560.0 L153.2,550.9 L155.1,542.0 L156.9,533.3 L158.8,524.9 L160.7,516.7 L162.5,508.6 L164.4,500.8 L166.3,493.2 L168.1,485.7 L170.0,478.4 L171.9,471.3 L173.7,464.4 L175.6,457.6 L177.5,450.9 L179.3,444.4 L181.2,438.1 L183.1,431.9 L184.9,425.8 L186.8,419.9 L188.7,414.0 L190.5,408.3 L192.4,402.7 L194.3,397.3 L196.1,391.9 L198.0,386.7 L199.9,381.5 L201.7,376.5 L203.6,371.5 L205.5,366.7 L207.3,361.9 L209.2,357.2 L211.1,352.6 L212.9,348.1 L214.8,343.7 L216.7,339.4 L218.5,335.1 L220.4,331.0 L222.3,326.8 L224.1,322.8 L226.0,318.8 L227.9,314.9 L229.7,311.1 L231.6,307.3 L233.5,303.6 L235.3,300.0 L237.2,296.4 L239.1,292.9 L240.9,289.4 L242.8,286.0 L244.7,282.7 L246.5,279.4 L248.4,276.1 L250.3,272.9 L252.1,269.8 L254.0,266.7 L255.9,263.6 L257.7,260.6 L259.6,257.6 L261.5,254.7 L263.3,251.9 L265.2,249.0 L267.1,246.2 L268.9,243.5 L270.8,240.8 L272.7,238.1 L274.5,235.5 L276.4,232.9 L278.3,230.3 L280.1,227.8 L282.0,225.3 L283.9,222.8 L285.7,220.4 L287.6,218.0 L289.5,215.7 L291.3,213.3 L293.2,211.0 L295.1,208.8 L296.9,206.5 L298.8,204.3 L300.7,202.2 L302.5,200.0 L304.4,197.9 L306.3,195.8 L308.1,193.7 L310.0,191.7 L311.9,189.6 L313.7,187.7 L315.6,185.7 L317.5,183.7 L319.3,181.8 L321.2,179.9 L323.1,178.0 L324.9,176.2 L326.8,174.4 L328.7,172.5 L330.5,170.8 L332.4,169.0 L334.3,167.2 L336.1,165.5 L338.0,163.8 L339.9,162.1 L341.7,160.5 L343.6,158.8 L345.5,157.2 L347.3,155.6 L349.2,154.0 L351.1,152.4 L352.9,150.8 L354.8,149.3 L356.7,147.7 L358.5,146.2 L360.4,144.7 L362.3,143.3 L364.1,141.8 L366.0,140.4 L367.9,138.9 L369.7,137.5 L371.6,136.1 L373.5,134.7 L375.3,133.3 L377.2,132.0 L379.1,130.6 L380.9,129.3 L382.8,128.0 L384.7,126.7 L386.5,125.4 L388.4,124.1 L390.3,122.8 L392.1,121.6 L394.0,120.3 L395.9,119.1 L397.7,117.9 L399.6,116.7 L401.5,115.5 L403.3,114.3 L405.2,113.1 L407.1,111.9 L408.9,110.8 L410.8,109.7 L412.7,108.5 L414.5,107.4 L416.4,106.3 L418.3,105.2 L420.1,104.1 L422.0,103.0 L423.9,102.0 L425.7,100.9 L427.6,99.9 L429.5,98.8 L431.3,97.8 L433.2,96.8 L435.1,95.7 L436.9,94.7 L438.8,93.7 L440.7,92.8 L442.5,91.8 L444.4,90.8 L446.3,89.8 L448.1,88.9 L450.0,87.9 L451.9,87.0 L453.7,86.1 L455.6,85.2 L457.5,84.2 L459.3,83.3 L461.2,82.4 L463.1,81.5 L464.9,80.7 L466.8,79.8 L468.7,78.9 L470.5,78.0 L472.4,77.2 L474.3,76.3 L476.1,75.5 L478.0,74.7 L479.9,73.8 L481.7,73.0 L483.6,72.2 L485.5,71.4 L487.3,70.6 L489.2,69.8 L491.1,69.0 L492.9,68.2 L494.8,67.4 L496.7,66.7 L498.5,65.9 L500.4,65.1 L502.3,64.4 L504.1,63.6 L506.0,62.9 L507.9,62.2 L509.7,61.4 L511.6,60.7 L513.5,60.0 L515.3,59.3 L517.2,58.5 L519.1,57.8 L520.9,57.1 L522.8,56.4 L524.7,55.8 L526.5,55.1 L528.4,54.4 L530.3,53.7 L532.1,53.0 L534.0,52.4 L535.9,51.7 L537.7,51.1 L539.6,50.4 L541.5,49.8 L543.3,49.1 L545.2,48.5 L547.1,47.9 L548.9,47.2 L550.8,46.6 L552.7,46.0 L554.5,45.4 L556.4,44.7 L558.3,44.1 L560.1,43.5 L562.0,42.9 L563.9,42.3 L565.7,41.8 L567.6,41.2 L569.5,40.6 L571.3,40.0 L571.3,40.0" class="fr"/></g>
+<text x="135" y="92" class="zone">Beyond the limit</text>
+<text x="135" y="112" class="zone2">the poor would fall</text>
+<text x="135" y="130" class="zone2">below subsistence</text>
+<g class="pt"><title>Nueva España 1790: income per capita ≈ $745, Gini ≈ 63.5</title><circle cx="289.5" cy="183.0" r="7" class="dot"/><text x="277.5" y="169.0" text-anchor="end" class="lb">Nueva España 1790</text></g>
+<g class="pt"><title>Holland 1732: income per capita ≈ $2,050, Gini ≈ 61</title><circle cx="776.7" cy="204.7" r="7" class="dot"/><text x="776.7" y="186.7" text-anchor="middle" class="lb">Holland 1732</text></g>
+<g class="pt"><title>Holland 1561: income per capita ≈ $1,145, Gini ≈ 56</title><circle cx="438.8" cy="248.0" r="7" class="dot"/><text x="450.8" y="242.0" text-anchor="start" class="lb minor">Holland 1561</text></g>
+<g class="pt"><title>France 1788: income per capita ≈ $1,150, Gini ≈ 54.5</title><circle cx="440.7" cy="261.0" r="7" class="dot"/><text x="452.7" y="273.0" text-anchor="start" class="lb">France 1788</text></g>
+<g class="pt"><title>Cracow 1578: income per capita ≈ $795, Gini ≈ 53</title><circle cx="308.1" cy="274.0" r="7" class="dot"/><text x="322.1" y="278.0" text-anchor="start" class="lb minor">Cracow 1578</text></g>
+<g class="pt"><title>Old Castile 1752: income per capita ≈ $740, Gini ≈ 52.3</title><circle cx="287.6" cy="280.1" r="7" class="dot"/><text x="273.6" y="290.1" text-anchor="end" class="lb minor">Old Castile 1752</text></g>
+<g class="pt"><title>England/Wales 1801–3: income per capita ≈ $2,025, Gini ≈ 51.2</title><circle cx="767.3" cy="289.6" r="7" class="dot"/><text x="767.3" y="315.6" text-anchor="middle" class="lb">England/Wales 1801–3</text></g>
+<g class="pt"><title>Tuscany 1427: income per capita ≈ $1,000, Gini ≈ 46</title><circle cx="384.7" cy="334.7" r="7" class="dot"/><text x="398.7" y="339.7" text-anchor="start" class="lb minor">Tuscany 1427</text></g>
+<g class="pt"><title>England/Wales 1688: income per capita ≈ $1,420, Gini ≈ 45</title><circle cx="541.5" cy="343.3" r="7" class="dot"/><text x="555.5" y="348.3" text-anchor="start" class="lb">England/Wales 1688</text></g>
+<g class="pt"><title>Byzantium 1000: income per capita ≈ $530, Gini ≈ 41</title><circle cx="209.2" cy="378.0" r="7" class="dot"/><text x="223.2" y="372.0" text-anchor="start" class="lb minor">Byzantium 1000</text></g>
+<g class="pt"><title>Mughal India 1750: income per capita ≈ $530, Gini ≈ 38.5</title><circle cx="209.2" cy="399.7" r="7" class="dot"/><text x="195.2" y="405.7" text-anchor="end" class="lb minor">Mughal India 1750</text></g>
+<g class="pt"><title>Brazil 1872: income per capita ≈ $715, Gini ≈ 38.7</title><circle cx="278.3" cy="397.9" r="7" class="dot"/><text x="292.3" y="402.9" text-anchor="start" class="lb minor">Brazil 1872</text></g>
+<g class="pt"><title>England/Wales 1290: income per capita ≈ $640, Gini ≈ 35.3</title><circle cx="250.3" cy="427.4" r="7" class="dot"/><text x="264.3" y="437.4" text-anchor="start" class="lb minor">England/Wales 1290</text></g>
+<g class="pt"><title>Bihar (India) 1807: income per capita ≈ $530, Gini ≈ 31</title><circle cx="209.2" cy="464.7" r="7" class="dot"/><text x="223.2" y="469.7" text-anchor="start" class="lb minor">Bihar (India) 1807</text></g>
+<g class="pt"><title>Naples 1811: income per capita ≈ $740, Gini ≈ 28</title><circle cx="287.6" cy="490.7" r="7" class="dot"/><text x="301.6" y="495.7" text-anchor="start" class="lb">Naples 1811</text></g>
+<g class="pt"><title>China 1880: income per capita ≈ $540, Gini ≈ 24</title><circle cx="212.9" cy="525.3" r="7" class="dot"/><text x="226.9" y="530.3" text-anchor="start" class="lb">China 1880</text></g>
+<g class="mos"><title>Moscow 1811 (national income): income per capita ≈ $1,030, Gini ≈ 65</title><circle cx="395.9" cy="170.0" r="30" fill="url(#glow-a)"/><circle cx="395.9" cy="170.0" r="11" class="pulse"/><circle cx="395.9" cy="170.0" r="10" class="mdot"/><text x="411.9" y="144.0" text-anchor="start" class="ml">Moscow 1811</text><text x="411.9" y="163.0" text-anchor="start" class="ms">national income</text></g>
+<g class="mos"><title>Moscow 1811 (provincial income): income per capita ≈ $780, Gini ≈ 57</title><circle cx="302.5" cy="239.3" r="30" fill="url(#glow-a)"/><circle cx="302.5" cy="239.3" r="11" class="pulse"/><circle cx="302.5" cy="239.3" r="10" class="mdot"/><text x="284.5" y="217.3" text-anchor="end" class="ml">Moscow 1811</text><text x="284.5" y="236.3" text-anchor="end" class="ms">provincial income</text></g>
+<text x="478" y="616" class="ax" text-anchor="middle">Income per capita (1990 international dollars)</text>
+<text transform="translate(22 300) rotate(-90)" class="ax" text-anchor="middle">Gini index</text>
+</svg>
+      <p class="cap">Figure 7 from Korchmina and Malinowski, <a href="https://doi.org/10.1017/S0022050725101071">“How Extractive Was Russian Serfdom?”</a> (<em>JEH</em>, 2026), redrawn and “improved” with AI. Comparison societies from Milanovic, Lindert and Williamson (2011). <a href="https://doi.org/10.3886/ICPSR301023.V1">Download the Moscow data</a>.</p>
+    </div>
+    </aside>
+    </div>
   </div>
 </section>
 </main>

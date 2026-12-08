@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Публикации · Елена Корчмина</title>
+<meta name="description" content="Елена Корчмина, экономический историк, факультет экономики Болонского университета. Экономическая история России XVIII–XIX веков: экономический рост, налоги, неравенство, крепостное право, дворянство и женская собственность.">
+<meta name="author" content="Елена Корчмина">
+<meta property="og:title" content="Публикации · Елена Корчмина">
+<meta property="og:description" content="Елена Корчмина, экономический историк, факультет экономики Болонского университета. Экономическая история России XVIII–XIX веков: экономический рост, налоги, неравенство, крепостное право, дворянство и женская собственность.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elena.korchmina.net/ru/publications.html">
+<meta property="og:image" content="https://elena.korchmina.net/Korchmina%27s%20picture.jpg">
+<link rel="alternate" hreflang="en" href="https://elena.korchmina.net/publications.html">
+<link rel="alternate" hreflang="ru" href="https://elena.korchmina.net/ru/publications.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F8F5F0; --ink:#24211D; --muted:#5D554D; --accent:#8C2926; --rule:#DDD4C8;
+    --nav:#3F3A34; --soft:#F1EBE2;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.6}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,41,38,.45)}
+  a:hover{border-bottom-color:var(--accent)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  .sans{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+
+  nav{position:sticky;top:0;background:rgba(248,245,240,.95);backdrop-filter:blur(6px);
+      border-bottom:1px solid var(--rule);z-index:10}
+  nav ul{list-style:none;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;justify-content:center;
+         gap:4px 26px;min-height:58px;align-items:center;max-width:980px;
+         font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:16px}
+  nav ul a{color:var(--nav);border:0;padding:4px 0}
+  nav ul a:hover{color:var(--accent)}
+  nav ul a.on{color:var(--accent);border-bottom:2px solid var(--accent)}
+
+  /* two-column layout: photo column + content column, shared by every section on the home page */
+  .grid{display:grid;grid-template-columns:190px 1fr;gap:0 48px}
+  .grid > .col{grid-column:2}
+  header{padding:64px 0 48px}
+  .photo{width:190px;height:190px;border-radius:50%;object-fit:cover;object-position:50% 30%;
+         border:4px solid #fff;background:#e9e2d6;box-shadow:0 18px 40px -18px rgba(36,33,29,.45)}
+  h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(40px,5.5vw,60px);
+     line-height:1.05;margin:4px 0 10px;letter-spacing:-.01em}
+  .role{margin:0;font-size:19px;font-weight:600}
+  .affil{margin:2px 0 26px;font-size:18px;color:var(--muted)}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 26px}
+  .btn{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:15px;
+       border:1px solid var(--accent);border-radius:6px;padding:8px 16px;color:var(--accent);background:#fff}
+  .btn:hover{background:var(--accent);color:#fff}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.primary:hover{background:#6f1f1d}
+  .bio p{margin:0 0 14px}
+  .label{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;
+         letter-spacing:0;color:var(--muted);font-weight:600;margin:26px 0 10px}
+  .social{display:flex;flex-wrap:wrap;gap:8px}
+  .social a{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;
+            border:1px solid var(--rule);border-radius:999px;padding:5px 13px;background:#fff;color:var(--nav)}
+  .social a:hover{border-color:var(--accent);color:var(--accent)}
+
+  section{padding:48px 0;border-top:1px solid var(--rule)}
+  main.page-top section{border-top:0;padding-top:56px}
+  h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:34px;margin:0 0 22px}
+  h3{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:15px;letter-spacing:0;
+     color:var(--muted);font-weight:600;margin:38px 0 12px}
+  h3:first-child{margin-top:0}
+  p{margin:0 0 16px}
+  .narrow{max-width:760px}
+
+  .news{list-style:none;margin:0;padding:0}
+  .news li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+  .news li:first-child{border-top:0}
+  .news .when{color:var(--muted);font-weight:600}
+
+  .timeline{list-style:none;margin:0;padding:0}
+  .timeline li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:8px 0}
+  .timeline .when{color:var(--muted);font-size:16px}
+
+  .topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:6px}
+  .topic{border-left:2px solid var(--accent);padding:4px 0 4px 16px}
+  .topic b{display:block;font-weight:600}
+  .topic span{color:var(--muted);font-size:16px}
+
+  ol.pubs{list-style:none;margin:0;padding:0}
+  ol.pubs li{padding:14px 0;border-top:1px solid var(--rule)}
+  ol.pubs li:first-child{border-top:0}
+  .yr{display:inline-block;min-width:52px;color:var(--muted);font-weight:600}
+  .title{font-weight:600}
+  a.title{color:var(--ink);border-bottom:1px solid rgba(140,41,38,.45)}
+  a.title:hover{color:var(--accent)}
+  .venue{font-style:italic}
+  .note{display:block;font-size:15px;color:var(--muted);margin-top:4px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .tag{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:12.5px;
+       border-radius:4px;padding:3px 9px;border:1px solid var(--rule);background:#fff;color:var(--nav)}
+  a.tag:hover{border-color:var(--accent);color:var(--accent)}
+  .tag.oa{background:#EEF3EA;border-color:#C9D8BF;color:#2F5A2A}
+  a.tag.oa:hover{border-color:#2F5A2A;color:#2F5A2A}
+
+  .license{margin:0 0 30px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--soft);
+           font-size:16px;line-height:1.55;color:var(--muted)}
+  .license b{color:var(--ink)}
+  .key{font-size:15px;color:var(--muted);margin:-8px 0 26px}
+
+  .channel{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px 24px;
+           border:1px solid var(--rule);border-radius:10px;background:#fff}
+  .channel b{font-size:22px;font-family:"Cormorant Garamond",Georgia,serif}
+  .channel p{margin:4px 0 0;color:var(--muted);font-size:16px}
+  .videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+  .video{border:0;color:var(--ink);display:block}
+  .video img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block;background:#e9e2d6}
+  .video .vt{display:block;font-weight:600;margin-top:8px;line-height:1.35}
+  .video .vm{display:block;font-size:14.5px;color:var(--muted);margin-top:2px}
+  .video:hover .vt{color:var(--accent)}
+
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+  .contact-grid div span{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+                         font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+
+
+  .lead{font-size:21px;line-height:1.55;margin:0 0 40px;color:var(--ink)}
+  .book{padding:30px 0 34px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:46px}
+  .book .kicker{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;color:var(--muted);font-weight:600;margin:0 0 10px}
+  .book h2.booktitle{font-size:clamp(30px,4vw,40px);line-height:1.12;margin:0 0 6px}
+  .book .subtitle{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;color:var(--muted);margin:0 0 6px}
+  .book .press{font-size:16px;color:var(--muted);margin:0 0 24px}
+  .rq{background:var(--soft);padding:16px 20px;border-radius:6px;margin:0 0 24px}
+  .rq b{display:block;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;color:var(--muted);margin-bottom:4px}
+  .rq span{font-size:19px;font-style:italic}
+  .themes{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+  .theme{padding:22px 0;border-top:1px solid var(--rule)}
+  .theme h4{font-size:20px;font-weight:600;margin:0 0 6px;color:var(--ink)}
+  .theme .q{font-style:italic;margin:0 0 8px}
+  .theme .f{font-size:16.5px;color:var(--muted);margin:0 0 10px}
+  .theme .papers{font-size:16px;margin:0;padding:0;list-style:none}
+  .theme .papers li{margin:3px 0}
+  .allpubs{display:inline-block;margin:34px 0 0;font-size:19px;font-weight:600;border-bottom:2px solid var(--accent)}
+  @media (max-width:760px){ .themes{grid-template-columns:1fr} .lead{font-size:19px} }
+
+  .photo-wide{width:100%;height:auto;border-radius:10px;display:block;margin:0 0 10px;box-shadow:0 18px 40px -24px rgba(36,33,29,.5)}
+  figure{margin:0 0 38px}
+  figcaption{font-size:14.5px;color:var(--muted);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+  .split{display:grid;grid-template-columns:1fr 300px;gap:36px;align-items:center;margin-bottom:34px}
+  .split .lead{margin:0}
+  .split img{width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 18px 40px -24px rgba(36,33,29,.5)}
+  @media (max-width:760px){ .split{grid-template-columns:1fr;gap:22px} }
+
+  .feature{margin:8px 0 50px;padding:28px 28px 22px;background:#fff;border:1px solid var(--rule);border-radius:14px}
+  .feature .kicker{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;color:var(--accent);font-weight:600;margin:0 0 6px}
+  .feature h3.ft{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;line-height:1.15;color:var(--ink);margin:0 0 6px;font-weight:600;letter-spacing:0}
+  .feature .sub{color:var(--muted);font-size:17px;margin:0 0 14px}
+  .feature .cap{font-size:14.5px;color:var(--muted);margin:10px 0 0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.5}
+  svg.ipf{width:100%;height:auto;display:block;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+  svg.ipf .g{stroke:#ECE5DA;stroke-width:1}
+  svg.ipf .tk{fill:#8A8178;font-size:15px}
+  svg.ipf .ax{fill:#5D554D;font-size:16px;font-weight:600}
+  svg.ipf .fr{fill:none;stroke:#8C2926;stroke-width:4;stroke-linecap:round}
+  svg.ipf .frl{fill:#8C2926;font-size:15px;font-weight:600;font-style:italic}
+  svg.ipf .zone{fill:#8C2926;font-size:22px;font-weight:700;font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.02em}
+  svg.ipf .zone2{fill:#8C2926;font-size:14px;opacity:.85}
+  svg.ipf .dot{fill:#F8F5F0;stroke:#5D554D;stroke-width:2.5;transition:all .2s}
+  svg.ipf .pt:hover .dot{fill:#24211D;stroke:#24211D}
+  svg.ipf .lb{fill:#3F3A34;font-size:15px}
+  svg.ipf .mdot{fill:#8C2926;stroke:#fff;stroke-width:3}
+  svg.ipf .ml{fill:#8C2926;font-size:18px;font-weight:700}
+  svg.ipf .ms{fill:#8C2926;font-size:15px}
+  svg.ipf .pulse{fill:none;stroke:#8C2926;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.6);opacity:0}}
+  @media (prefers-reduced-motion:reduce){svg.ipf .pulse{animation:none}}
+  @media (max-width:760px){ .feature{padding:18px 12px 14px} .feature h3.ft{font-size:24px} svg.ipf .minor{display:none} svg.ipf .lb{font-size:19px} svg.ipf .tk{font-size:19px} svg.ipf .ax{font-size:20px} svg.ipf .ml{font-size:22px} svg.ipf .ms{font-size:19px} svg.ipf .zone2{display:none} svg.ipf .frl{font-size:18px} }
+
+  .legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 10px;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14.5px;color:var(--nav)}
+  .legend span{display:inline-flex;align-items:center;gap:8px}
+  .legend i{display:inline-block}
+  .lg-m{width:13px;height:13px;border-radius:50%;background:#8C2926;box-shadow:0 0 0 4px rgba(140,41,38,.18)}
+  .lg-o{width:11px;height:11px;border-radius:50%;border:2.5px solid #5D554D;background:#F8F5F0}
+  .lg-f{width:28px;height:0;border-top:4px solid #8C2926;border-radius:2px}
+
+  .data-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:48px;align-items:start}
+  .data-side{position:sticky;top:90px}
+  .data-side figure{margin:0}
+  .data-side img{width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 18px 40px -24px rgba(36,33,29,.5);margin-bottom:10px}
+  @media (max-width:860px){ .data-grid{grid-template-columns:1fr;gap:28px} .data-side{position:static;order:-1;max-width:360px} }
+
+  .wide-research{max-width:1160px}
+  .research-grid{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:44px;align-items:start}
+  .research-side{position:sticky;top:84px}
+  .research-side .feature{margin:0;padding:22px 20px 16px}
+  .research-side .feature h3.ft{font-size:25px}
+  .research-side .feature .sub{font-size:16px}
+  .research-side .legend{font-size:13.5px;gap:6px 16px}
+  .research-side svg.ipf .minor,.research-side svg.ipf .zone2{display:none}
+  .research-side svg.ipf .lb,.research-side svg.ipf .tk{font-size:21px}
+  .research-side svg.ipf .ax{font-size:21px}
+  .research-side svg.ipf .ml{font-size:24px}
+  .research-side svg.ipf .ms{font-size:20px}
+  .research-side svg.ipf .zone{font-size:26px}
+  .chart-inline{display:none}
+  @media (max-width:960px){ .research-grid{grid-template-columns:1fr} .research-side{display:none} .chart-inline{display:block} }
+
+  .epigraph{margin:-6px 0 38px;padding:4px 0 4px 22px;border-left:3px solid var(--accent);max-width:640px}
+  .epigraph p{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:27px;line-height:1.3;color:var(--ink);margin:0 0 6px}
+  .epigraph cite{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-style:normal;font-size:14px;color:var(--muted)}
+  @media (max-width:760px){ .epigraph p{font-size:22px} }
+
+  .ai-box{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:26px 28px 24px;margin:0 0 44px}
+  .ai-box .kicker{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;color:var(--accent);font-weight:600;margin:0 0 6px}
+  .ai-box h3.ft{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;line-height:1.2;color:var(--ink);margin:0 0 14px;font-weight:600}
+  @media (max-width:760px){ .ai-box{padding:20px 18px} .ai-box h3.ft{font-size:24px} }
+
+  .subnav{position:sticky;top:58px;z-index:5;display:flex;flex-wrap:wrap;gap:6px;padding:12px 0;margin:-6px 0 22px;background:rgba(248,245,240,.96);border-bottom:1px solid var(--rule)}
+  .subnav a{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:13.5px;border:1px solid var(--rule);border-radius:999px;padding:4px 11px;background:#fff;color:var(--nav)}
+  .subnav a:hover{border-color:var(--accent);color:var(--accent)}
+  h3[id]{scroll-margin-top:140px}
+  @media (max-width:760px){ .subnav{top:0;position:static} .subnav a{font-size:13.5px;padding:4px 11px} }
+
+  nav li.lang{margin-left:6px;padding-left:16px;border-left:1px solid var(--rule)}
+  nav li.lang{display:flex;gap:2px}
+  nav li.lang a{font-weight:600;color:var(--muted);padding-left:6px;padding-right:6px}
+  nav li.lang a.cur{color:var(--accent);border-bottom:none}
+
+  footer{padding:30px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
+
+  @media (max-width:760px){
+    nav ul{gap:2px 16px;font-size:15px;padding:8px 12px}
+    .grid{grid-template-columns:1fr}
+    .grid > .col{grid-column:1}
+    header{padding:32px 0 28px}
+    .photo-col{display:flex;justify-content:center;margin-bottom:18px}
+    .photo{width:150px;height:150px}
+    .head-text{text-align:center}
+    .actions{justify-content:center}
+    .timeline li{grid-template-columns:1fr;gap:0}
+    .news li{grid-template-columns:52px 1fr}
+    .channel{grid-template-columns:1fr}
+    section{padding:36px 0}
+  }
+</style>
+</head>
+<body>
+<nav>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="research.html">Исследования</a></li>
+    <li><a href="publications.html" class="on">Публикации</a></li>
+    <li><a href="data.html">Данные</a></li>
+    <li><a href="teaching.html">Преподавание</a></li>
+    <li><a href="media.html">Медиа</a></li>
+    <li><a href="cv.html">CV</a></li>
+    <li><a href="contact.html">Контакты</a></li>
+    <li class="lang"><a href="../publications.html" lang="en" hreflang="en" title="English version">EN</a><a class="cur" href="publications.html" aria-current="true">RU</a></li>
+  </ul>
+</nav>
+
+<main class="page-top">
+<section>
+  <div class="wrap narrow">
+    <h2>Публикации</h2>
+    <nav class="subnav" aria-label="Разделы публикаций">
+      <a href="#book">Книга</a><a href="#articles">Статьи</a><a href="#working-papers">Working papers</a><a href="#chapters">Главы в книгах</a><a href="#russian">На русском</a><a href="#dissertation">Диссертация</a>
+    </nav>
+    <p class="key">Нажмите на название, чтобы открыть работу. Ссылки <span class="tag oa">Открытый доступ</span> и <span class="tag oa">бесплатные версии</span> доступны всем без подписки.</p>
+
+    <h3 id="book">Книга в работе</h3>
+    <ol class="pubs">
+      <li><span class="title">How Russian Women Chose Patriarchy: Peer-Pressure, Rising Prosperity, and the Enlightenment Ideal.</span> <span class="venue">Princeton University Press</span> (договор).</li>
+    </ol>
+
+    <h3 id="articles">Статьи в журналах</h3>
+    <ol class="pubs">
+      <li><span class="yr">2026</span> с М. Малиновским. <a class="title" href="https://doi.org/10.1017/S0022050725101071">“How Extractive Was Russian Serfdom? Income Inequality in Moscow Province in the Early Nineteenth Century”</a> <span class="venue">The Journal of Economic History</span> 86(1): 67–108.
+        <div class="tags"><a class="tag oa" href="https://doi.org/10.1017/S0022050725101071">Открытый доступ</a></div></li>
+      <li><span class="yr">2024</span> со С. Бродберри. <a class="title" href="https://doi.org/10.1017/S0022050724000287">“Catching-Up and Falling Behind: Russian Economic Growth, 1690s–1880s”</a> <span class="venue">The Journal of Economic History</span> 84(4): 997–1028.
+        <div class="tags"><a class="tag oa" href="https://doi.org/10.1017/S0022050724000287">Открытый доступ</a></div></li>
+      <li><span class="yr">2024</span> <a class="title" href="https://doi.org/10.1410/115800">“Should I Stay or Should I Go? Living Standards of Serfs and Peasants in 18th-Century Moscow”</a> <span class="venue">Rivista di Storia Economica</span> 2024/3: 277–305.
+        <div class="tags"><a class="tag" href="https://doi.org/10.1410/115800">На сайте издательства</a></div></li>
+      <li><span class="yr">2022</span> <a class="title" href="https://hdl.handle.net/11585/968950">“Peer Pressure: The Puzzle of Aristocrats’ Tax Compliance in Early Nineteenth-Century Moscow”</a> <span class="venue">The Economic History Review</span> 75(3): 779–800.
+        <div class="tags"><a class="tag oa" href="https://hdl.handle.net/11585/968950">Бесплатная авторская версия</a><a class="tag" href="https://doi.org/10.1111/ehr.13114">На сайте издательства</a></div></li>
+      <li><span class="yr">2022</span> с М. Киселёвым. <a class="title" href="https://hdl.handle.net/11585/968955">“‘Luxury beyond Morals’: The Rise and Transformation of the Concept in Eighteenth-Century Russia”</a> <span class="venue">Journal of the History of Economic Thought</span> 44(3): 437–455.
+        <div class="tags"><a class="tag oa" href="https://hdl.handle.net/11585/968955">Бесплатная авторская версия</a><a class="tag" href="https://doi.org/10.1017/S1053837221000183">На сайте издательства</a></div></li>
+      <li><span class="yr">2021</span> с П. Шарпом. <a class="title" href="https://doi.org/10.32609/j.ruje.7.49151">“Denmark and Russia: What Can We Learn from the Historical Comparison of Two Great Arctic Agricultural Empires?”</a> <span class="venue">Russian Journal of Economics</span> 7(2): 105–118.
+        <div class="tags"><a class="tag oa" href="https://doi.org/10.32609/j.ruje.7.49151">Открытый доступ</a></div></li>
+      <li><span class="yr">2020</span> с А. Федотовой. <a class="title" href="https://doi.org/10.3197/ge.2020.130302">“Cattle Pasturing as a Traditional Form of Forest Use and Conflicts between Peasants and Forestry Administration in the Long Nineteenth Century (The Case of Białowieża Forest)”</a> <span class="venue">Global Environment</span> 13(3): 525–554.
+        <div class="tags"><a class="tag" href="https://doi.org/10.3197/ge.2020.130302">На сайте издательства</a><a class="tag oa" href="https://repec.ranepa.ru/rnp/rupeas/rps2219.pdf">Расширенная версия на русском, бесплатно</a></div></li>
+      <li><span class="yr">2019</span> с И. Федюкиным. <a class="title" href="https://doi.org/10.1111/ehr.12666">“Extralegal Payments to State Officials in Russia, 1750s–1830s: Assessing the Burden of Corruption”</a> <span class="venue">The Economic History Review</span> 72(1): 156–181.
+        <div class="tags"><a class="tag" href="https://doi.org/10.1111/ehr.12666">На сайте издательства</a><a class="tag oa" href="https://ideas.repec.org/p/hig/wpaper/136-hum-2016.html">Бесплатная версия (препринт)</a></div></li>
+      <li><span class="yr">2018</span> с А. Зориным. <a class="title" href="https://ora.ox.ac.uk/objects/uuid:6223aadf-c209-49a6-becd-1f3bc6090e56">“Karamzin and Money”</a> <span class="venue">Cahiers du Monde Russe</span> 59(1): 117–140.
+        <div class="tags"><a class="tag oa" href="https://ora.ox.ac.uk/objects/uuid:6223aadf-c209-49a6-becd-1f3bc6090e56">Бесплатная авторская версия</a><a class="tag" href="https://doi.org/10.4000/monderusse.10272">На сайте издательства</a></div></li>
+      <li><span class="yr">2018</span> <a class="title" href="https://doi.org/10.15826/qr.2018.4.351">“Conceptualising the Notion of ‘Profit’ among the Russian Nobility (Second Half of the 18th – First Half of the 19th Centuries)”</a> <span class="venue">Quaestio Rossica</span> 6(4): 1144–1159.
+        <div class="tags"><a class="tag oa" href="https://doi.org/10.15826/qr.2018.4.351">Открытый доступ</a></div></li>
+    </ol>
+
+    <h3 id="working-papers">Working papers</h3>
+    <ol class="pubs">
+      <li>с М. Суисс. <span class="title">“Ethnicity, Discrimination and Entry into Industry: Evidence from the Russian Empire.”</span></li>
+      <li><a class="title" href="https://www.ehes.org/wp/EHES_243.pdf">“Wealth, Inequality, and Sex: The Changes in Female and Male Wealth and Their Consequences for the Governance of the Russian Empire from the 1700s to the 1850s.”</a> <span class="venue">EHES Working Paper</span> No. 243, 2023.
+        <div class="tags"><a class="tag oa" href="https://www.ehes.org/wp/EHES_243.pdf">PDF бесплатно</a></div></li>
+      <li><span class="title">“Institutions in Russia under the Ancien Régime (1725–1861): Taxation, Property, and Elections.”</span></li>
+      <li><span class="title">“The Transfer of Knowledge under the Autocracy: How Did Danish Entrepreneurs Manage to Get Russian Money in the 19th and 20th Centuries?”</span></li>
+    </ol>
+    <p class="label" style="margin-top:22px">Работы в процессе</p>
+    <ol class="pubs">
+      <li><span class="title">“Living Standards in Russia in Regional and Historical Perspective.”</span></li>
+      <li>с Т. Валетовым и Р. Кончаковым. <span class="title">“A New Russian Price Index for the 19th Century.”</span></li>
+    </ol>
+
+    <h3 id="chapters">Главы в книгах</h3>
+    <ol class="pubs">
+      <li><span class="yr">2017</span> <a class="title" href="https://doi.org/10.11647/OBP.0122.09">“What Could the Empress Know About Her Money? Russian Poll Tax Revenues in the Eighteenth Century”</a> <span class="venue"></span>In: S. Franklin, K. Bowers (eds), <em>Information and Empire: Mechanisms of Communication in Russia, 1600–1850</em>. Cambridge: Open Book Publishers, 287–310.
+        <div class="tags"><a class="tag oa" href="https://doi.org/10.11647/OBP.0122.09">Открытый доступ</a></div></li>
+      <li><span class="yr">2016</span> <span class="title">“The Practice of Personal Finance and the Problem of Debt among the Noble Elite in Eighteenth-Century Russia”</span> <span class="venue"></span>In A. Zorin, A. Schönle and A. Evstratov (eds), <em>The Europeanized Elite in Russia, 1762–1825</em>. NIU Press, 162–192.</li>
+    </ol>
+
+    <h3 id="russian">На русском языке</h3>
+    <p class="label" style="margin-top:0">Статьи</p>
+    <ol class="pubs">
+      <li><span class="yr">2020</span> <a class="title" href="https://publications.hse.ru/pubs/share/direct/380312141.pdf">Поденные заработки чернорабочих и цены в Москве и Тобольске в XVIII в.</a> // <span class="venue">Уральский исторический вестник</span>. 2020. № 1.
+        <div class="tags"><a class="tag oa" href="https://publications.hse.ru/pubs/share/direct/380312141.pdf">Полный текст бесплатно</a></div></li>
+      <li><span class="yr">2020</span> с Р. Кончаковым. <a class="title" href="https://history.jes.su/s207987840009536-8-1/">Кто кормил московских дворян? О структуре душевладений дворян Московской губернии в 1812 г.</a> // <span class="venue">История</span>. 2020.
+        <div class="tags"><a class="tag oa" href="https://history.jes.su/s207987840009536-8-1/">Полный текст бесплатно</a></div></li>
+      <li><span class="yr">2015</span> <a class="title" href="https://publications.hse.ru/view/157529309">Подушная подать: микроисследование по материалам Переславль-Рязанского уезда в середине XVIII века</a> // <span class="venue">Экономическая история</span>. 2015. № 2 (29). С. 8–23.
+        <div class="tags"><a class="tag" href="https://publications.hse.ru/view/157529309">Читать</a></div></li>
+      <li><span class="yr">2015</span> <a class="title" href="https://publications.hse.ru/view/138967990">«В честь взяток не давать»: «почесть» и «взятка» в послепетровской России</a> // <span class="venue">Российская история</span>. 2015. № 2.
+        <div class="tags"><a class="tag" href="https://publications.hse.ru/view/138967990">Читать</a></div></li>
+      <li><span class="yr">2015</span> <a class="title" href="https://publications.hse.ru/view/162559407">«Набрать поболее дамских уполномочий»: участие дворянок в сословных выборах в России в первой половине XIX в. (по материалам Рязанской губернии)</a> // <span class="venue">Российская история</span>. 2015. № 6.
+        <div class="tags"><a class="tag" href="https://publications.hse.ru/view/162559407">Читать</a></div></li>
+      <li><span class="yr">2013</span> <a class="title" href="https://publications.hse.ru/view/115884417">«…Многие миллионы государственной казны в неизвестности находятся…»: недоимки по подушной подати 1720-х – 1760-х гг.</a> // <span class="venue">Российская история</span>. 2013. № 5. С. 77–91.
+        <div class="tags"><a class="tag" href="https://publications.hse.ru/view/115884417">Читать</a></div></li>
+      <li><span class="yr">2010</span> <span class="title">Переселение беднейшего дворянства из Рязанской в Симбирскую губернию в 1840–1850-х гг.</span> // <span class="venue">Известия Самарского научного центра РАН</span>. 2010. Т. 12. № 6.</li>
+    </ol>
+    <p class="label" style="margin-top:22px">Главы в книгах</p>
+    <ol class="pubs">
+      <li><span class="yr">2014</span> с И. Федюкиным. <a class="title" href="https://statehistory.ru/5699/Sobiraemost-podushnoy-podati-v-seredine-XVIII-v--k-voprosu-ob-effektivnosti-gosudarstvennogo-apparata-v-Rossii-v-istoricheskoy-perspektive">Собираемость подушной подати в середине XVIII в.: к вопросу об эффективности государственного аппарата в России в исторической перспективе</a> // <span class="venue">Экономическая история: Ежегодник. 2013</span>. М., 2014. С. 89–127.
+        <div class="tags"><a class="tag oa" href="https://statehistory.ru/5699/Sobiraemost-podushnoy-podati-v-seredine-XVIII-v--k-voprosu-ob-effektivnosti-gosudarstvennogo-apparata-v-Rossii-v-istoricheskoy-perspektive">Полный текст бесплатно</a></div></li>
+      <li><span class="yr">2013</span> <a class="title" href="https://publications.hse.ru/view/115884650">Начало нового XIX века в русской провинции: взгляд современников</a> // <span class="venue">Изобретение века. Проблемы и модели времени в России и Европе XIX столетия</span>. М., 2013.
+        <div class="tags"><a class="tag" href="https://publications.hse.ru/view/115884650">Читать</a></div></li>
+    </ol>
+
+    <h3 id="dissertation">Кандидатская диссертация</h3>
+    <ol class="pubs">
+      <li><span class="yr">2010</span> <a class="title" href="https://www.dissercat.com/content/dvoryanskoe-soslovnoe-samoupravlenie-v-pervoi-polovine-xix-v">Дворянское сословное самоуправление в первой половине XIX в.: на материалах Рязанской губернии</a>. Диссертация на соискание учёной степени кандидата исторических наук, Владимирский государственный гуманитарный университет. 274 с.
+        <div class="tags"><a class="tag oa" href="https://www.dissercat.com/content/dvoryanskoe-soslovnoe-samoupravlenie-v-pervoi-polovine-xix-v">Автореферат бесплатно</a></div></li>
+    </ol>
+
+    <div style="margin-top:40px"><p class="license"><b>Разрешение на использование моих работ.</b> Вы можете свободно использовать мои статьи и исследования в некоммерческих целях (для науки, преподавания и учёбы) с указанием ссылки. Для коммерческого использования нужно моё письменное разрешение. Для статей, уже опубликованных в журналах, действуют также условия издательства.</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© Елена Корчмина · <a href="mailto:elena.korchmina@unibo.it">elena.korchmina@unibo.it</a></div>
+</footer>
+</body>
+</html>

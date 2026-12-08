@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Media — Elena Korchmina</title>
+<title>Media · Elena Korchmina</title>
 <meta name="description" content="Elena Korchmina, economic historian, Department of Economics, University of Bologna. Research on the economic history of pre-industrial Russia: growth, taxation, inequality, serfdom, nobility and women's wealth.">
 <meta name="author" content="Elena Korchmina">
-<meta property="og:title" content="Media — Elena Korchmina">
+<meta property="og:title" content="Media · Elena Korchmina">
 <meta property="og:description" content="Elena Korchmina, economic historian, Department of Economics, University of Bologna. Research on the economic history of pre-industrial Russia: growth, taxation, inequality, serfdom, nobility and women's wealth.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://elena.korchmina.net/">
 <meta property="og:image" content="https://elena.korchmina.net/Korchmina%27s%20picture.jpg">
+<link rel="alternate" hreflang="en" href="https://elena.korchmina.net/media.html">
+<link rel="alternate" hreflang="ru" href="https://elena.korchmina.net/ru/media.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -211,6 +213,17 @@
   .ai-box h3.ft{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;line-height:1.2;color:var(--ink);margin:0 0 14px;font-weight:600}
   @media (max-width:760px){ .ai-box{padding:20px 18px} .ai-box h3.ft{font-size:24px} }
 
+  .subnav{position:sticky;top:58px;z-index:5;display:flex;flex-wrap:wrap;gap:6px;padding:12px 0;margin:-6px 0 22px;background:rgba(248,245,240,.96);border-bottom:1px solid var(--rule)}
+  .subnav a{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:13.5px;border:1px solid var(--rule);border-radius:999px;padding:4px 11px;background:#fff;color:var(--nav)}
+  .subnav a:hover{border-color:var(--accent);color:var(--accent)}
+  h3[id]{scroll-margin-top:140px}
+  @media (max-width:760px){ .subnav{top:0;position:static} .subnav a{font-size:13.5px;padding:4px 11px} }
+
+  nav li.lang{margin-left:6px;padding-left:16px;border-left:1px solid var(--rule)}
+  nav li.lang{display:flex;gap:2px}
+  nav li.lang a{font-weight:600;color:var(--muted);padding-left:6px;padding-right:6px}
+  nav li.lang a.cur{color:var(--accent);border-bottom:none}
+
   footer{padding:30px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
 
   @media (max-width:760px){
@@ -240,6 +253,7 @@
     <li><a href="media.html" class="on">Media</a></li>
     <li><a href="cv.html">CV</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li class="lang"><a class="cur" href="media.html" aria-current="true">EN</a><a href="ru/media.html" lang="ru" hreflang="ru" title="Русская версия">RU</a></li>
   </ul>
 </nav>
 

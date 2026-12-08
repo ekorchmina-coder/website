@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Publications — Elena Korchmina</title>
+<title>Publications · Elena Korchmina</title>
 <meta name="description" content="Elena Korchmina, economic historian, Department of Economics, University of Bologna. Research on the economic history of pre-industrial Russia: growth, taxation, inequality, serfdom, nobility and women's wealth.">
 <meta name="author" content="Elena Korchmina">
-<meta property="og:title" content="Publications — Elena Korchmina">
+<meta property="og:title" content="Publications · Elena Korchmina">
 <meta property="og:description" content="Elena Korchmina, economic historian, Department of Economics, University of Bologna. Research on the economic history of pre-industrial Russia: growth, taxation, inequality, serfdom, nobility and women's wealth.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://elena.korchmina.net/">
 <meta property="og:image" content="https://elena.korchmina.net/Korchmina%27s%20picture.jpg">
+<link rel="alternate" hreflang="en" href="https://elena.korchmina.net/publications.html">
+<link rel="alternate" hreflang="ru" href="https://elena.korchmina.net/ru/publications.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -211,6 +213,17 @@
   .ai-box h3.ft{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;line-height:1.2;color:var(--ink);margin:0 0 14px;font-weight:600}
   @media (max-width:760px){ .ai-box{padding:20px 18px} .ai-box h3.ft{font-size:24px} }
 
+  .subnav{position:sticky;top:58px;z-index:5;display:flex;flex-wrap:wrap;gap:6px;padding:12px 0;margin:-6px 0 22px;background:rgba(248,245,240,.96);border-bottom:1px solid var(--rule)}
+  .subnav a{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:13.5px;border:1px solid var(--rule);border-radius:999px;padding:4px 11px;background:#fff;color:var(--nav)}
+  .subnav a:hover{border-color:var(--accent);color:var(--accent)}
+  h3[id]{scroll-margin-top:140px}
+  @media (max-width:760px){ .subnav{top:0;position:static} .subnav a{font-size:13.5px;padding:4px 11px} }
+
+  nav li.lang{margin-left:6px;padding-left:16px;border-left:1px solid var(--rule)}
+  nav li.lang{display:flex;gap:2px}
+  nav li.lang a{font-weight:600;color:var(--muted);padding-left:6px;padding-right:6px}
+  nav li.lang a.cur{color:var(--accent);border-bottom:none}
+
   footer{padding:30px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
 
   @media (max-width:760px){
@@ -240,6 +253,7 @@
     <li><a href="media.html">Media</a></li>
     <li><a href="cv.html">CV</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li class="lang"><a class="cur" href="publications.html" aria-current="true">EN</a><a href="ru/publications.html" lang="ru" hreflang="ru" title="Русская версия">RU</a></li>
   </ul>
 </nav>
 
@@ -247,14 +261,17 @@
 <section>
   <div class="wrap narrow">
     <h2>Publications</h2>
+    <nav class="subnav" aria-label="Publication types">
+      <a href="#book">Book</a><a href="#articles">Journal articles</a><a href="#working-papers">Working papers</a><a href="#chapters">Book chapters</a><a href="#russian">In Russian</a><a href="#dissertation">Dissertation</a>
+    </nav>
     <p class="key">Click a title to read the paper. <span class="tag oa">Open access</span> and <span class="tag oa">Free</span> links can be read by anyone without a subscription.</p>
 
-    <h3>Book in progress</h3>
+    <h3 id="book">Book in progress</h3>
     <ol class="pubs">
       <li><span class="title">How Russian Women Chose Patriarchy: Peer-Pressure, Rising Prosperity, and the Enlightenment Ideal.</span> <span class="venue">Princeton University Press</span> (under contract).</li>
     </ol>
 
-    <h3>Journal articles</h3>
+    <h3 id="articles">Journal articles</h3>
     <ol class="pubs">
       <li><span class="yr">2026</span> with M. Malinowski. <a class="title" href="https://doi.org/10.1017/S0022050725101071">“How Extractive Was Russian Serfdom? Income Inequality in Moscow Province in the Early Nineteenth Century”</a> <span class="venue">The Journal of Economic History</span> 86(1): 67–108.
         <div class="tags"><a class="tag oa" href="https://doi.org/10.1017/S0022050725101071">Open access</a></div></li>
@@ -278,14 +295,29 @@
         <div class="tags"><a class="tag oa" href="https://doi.org/10.15826/qr.2018.4.351">Open access</a></div></li>
     </ol>
 
-    <h3>Book chapters</h3>
+    <h3 id="working-papers">Working papers</h3>
+    <ol class="pubs">
+      <li>with M. Suisse. <span class="title">“Ethnicity, Discrimination and Entry into Industry: Evidence from the Russian Empire.”</span></li>
+      <li><a class="title" href="https://www.ehes.org/wp/EHES_243.pdf">“Wealth, Inequality, and Sex: The Changes in Female and Male Wealth and Their Consequences for the Governance of the Russian Empire from the 1700s to the 1850s.”</a> <span class="venue">EHES Working Paper</span> No. 243, 2023.
+        <div class="tags"><a class="tag oa" href="https://www.ehes.org/wp/EHES_243.pdf">Free PDF</a></div></li>
+      <li><span class="title">“Institutions in Russia under the Ancien Régime (1725–1861): Taxation, Property, and Elections.”</span></li>
+      <li><span class="title">“The Transfer of Knowledge under the Autocracy: How Did Danish Entrepreneurs Manage to Get Russian Money in the 19th and 20th Centuries?”</span></li>
+    </ol>
+    <p class="label" style="margin-top:22px">Work in progress</p>
+    <ol class="pubs">
+      <li><span class="title">“Living Standards in Russia in Regional and Historical Perspective.”</span></li>
+      <li>with T. Valetov and R. Konchakov. <span class="title">“A New Russian Price Index for the 19th Century.”</span></li>
+    </ol>
+
+    <h3 id="chapters">Book chapters</h3>
     <ol class="pubs">
       <li><span class="yr">2017</span> <a class="title" href="https://doi.org/10.11647/OBP.0122.09">“What Could the Empress Know About Her Money? Russian Poll Tax Revenues in the Eighteenth Century”</a> <span class="venue"></span>In S. Franklin and K. Bowers (eds), <em>Information and Empire: Mechanisms of Communication in Russia, 1600–1850</em>. Cambridge: Open Book Publishers, 287–310.
         <div class="tags"><a class="tag oa" href="https://doi.org/10.11647/OBP.0122.09">Open access</a></div></li>
       <li><span class="yr">2016</span> <span class="title">“The Practice of Personal Finance and the Problem of Debt among the Noble Elite in Eighteenth-Century Russia”</span> <span class="venue"></span>In A. Zorin, A. Schönle and A. Evstratov (eds), <em>The Europeanized Elite in Russia, 1762–1825</em>. NIU Press, 162–192.</li>
     </ol>
 
-    <h3>Articles in Russian</h3>
+    <h3 id="russian">In Russian</h3>
+    <p class="label" style="margin-top:0">Articles</p>
     <ol class="pubs">
       <li><span class="yr">2020</span> <a class="title" href="https://publications.hse.ru/pubs/share/direct/380312141.pdf">Поденные заработки чернорабочих и цены в Москве и Тобольске в XVIII в.</a> // <span class="venue">Уральский исторический вестник</span>. 2020. № 1.<span class="note">English: “Daily Wages of Construction Labourers and Prices in Moscow and Tobolsk in the 18th Century”</span>
         <div class="tags"><a class="tag oa" href="https://publications.hse.ru/pubs/share/direct/380312141.pdf">Free full text (in Russian)</a></div></li>
@@ -301,22 +333,21 @@
         <div class="tags"><a class="tag" href="https://publications.hse.ru/view/115884417">Russian version</a></div></li>
       <li><span class="yr">2010</span> <span class="title">Переселение беднейшего дворянства из Рязанской в Симбирскую губернию в 1840–1850-х гг.</span> // <span class="venue">Известия Самарского научного центра РАН</span>. 2010. Т. 12. № 6.<span class="note">English: “Relocation of the Poorest Nobility from Ryazan to Simbirsk Region in the 1840s–1850s”</span></li>
     </ol>
-
-    <h3>Book chapters in Russian</h3>
+    <p class="label" style="margin-top:22px">Book chapters</p>
     <ol class="pubs">
       <li><span class="yr">2014</span> with I. Fedyukin. <a class="title" href="https://statehistory.ru/5699/Sobiraemost-podushnoy-podati-v-seredine-XVIII-v--k-voprosu-ob-effektivnosti-gosudarstvennogo-apparata-v-Rossii-v-istoricheskoy-perspektive">Собираемость подушной подати в середине XVIII в.: к вопросу об эффективности государственного аппарата в России в исторической перспективе</a> // <span class="venue">Экономическая история: Ежегодник. 2013</span>. М., 2014. С. 89–127.<span class="note">English: “Collecting Poll Tax in the Mid-Eighteenth Century: Assessing the Effectiveness of the Russian State Apparatus in Historical Perspective”</span>
         <div class="tags"><a class="tag oa" href="https://statehistory.ru/5699/Sobiraemost-podushnoy-podati-v-seredine-XVIII-v--k-voprosu-ob-effektivnosti-gosudarstvennogo-apparata-v-Rossii-v-istoricheskoy-perspektive">Free full text (in Russian)</a></div></li>
       <li><span class="yr">2013</span> <a class="title" href="https://publications.hse.ru/view/115884650">Начало нового XIX века в русской провинции: взгляд современников</a> // <span class="venue">Изобретение века. Проблемы и модели времени в России и Европе XIX столетия</span>. М., 2013.<span class="note">English: “The Beginning of the 19th Century in Russian Provinces: The Perception of Contemporaries”</span>
         <div class="tags"><a class="tag" href="https://publications.hse.ru/view/115884650">Russian version</a></div></li>
     </ol>
-    <h3>PhD dissertation</h3>
+
+    <h3 id="dissertation">PhD dissertation</h3>
     <ol class="pubs">
       <li><span class="yr">2010</span> <a class="title" href="https://www.dissercat.com/content/dvoryanskoe-soslovnoe-samoupravlenie-v-pervoi-polovine-xix-v">Дворянское сословное самоуправление в первой половине XIX в.: на материалах Рязанской губернии</a>. Candidate of Sciences (PhD) in Russian History, Vladimir State Humanitarian University. 274 pp.<span class="note">English: “Noble self-government in the first half of the 19th century: the case of Ryazan province”</span>
         <div class="tags"><a class="tag oa" href="https://www.dissercat.com/content/dvoryanskoe-soslovnoe-samoupravlenie-v-pervoi-polovine-xix-v">Summary (avtoreferat) free to read, in Russian</a></div></li>
     </ol>
 
-    <p class="note" style="margin-top:22px;margin-bottom:30px">Working papers and work in progress are listed on the <a href="research.html">Research</a> page.</p>
-    <p class="license"><b>Permission to use my research.</b> You are welcome to use my papers and research for non-commercial purposes (research, teaching, study), with proper citation. Commercial use requires my written permission. For articles already published in journals, the publisher’s terms also apply.</p>
+    <div style="margin-top:40px"><p class="license"><b>Permission to use my research.</b> You are welcome to use my papers and research for non-commercial purposes (research, teaching, study), with proper citation. Commercial use requires my written permission. For articles already published in journals, the publisher’s terms also apply.</p></div>
   </div>
 </section>
 </main>
